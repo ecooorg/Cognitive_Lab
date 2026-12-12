@@ -692,6 +692,52 @@
       "kind": "counterexample",
       "value": []
     },
+    "counterexample:g25_0:-2_-1": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g25_0"
+      ],
+      "key": "counterexample:g25_0:-2_-1",
+      "kind": "counterexample",
+      "value": [
+        -2,
+        -1
+      ]
+    },
+    "counterexample:g25_2:4_-6": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g25_2"
+      ],
+      "key": "counterexample:g25_2:4_-6",
+      "kind": "counterexample",
+      "value": [
+        4,
+        -6
+      ]
+    },
+    "counterexample:g25_2:6": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g25_2"
+      ],
+      "key": "counterexample:g25_2:6",
+      "kind": "counterexample",
+      "value": [
+        6
+      ]
+    },
+    "counterexample:g25_4:6": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g25_4"
+      ],
+      "key": "counterexample:g25_4:6",
+      "kind": "counterexample",
+      "value": [
+        6
+      ]
+    },
     "counterexample:odds_desc:-9_-1": {
       "confidence": 1.0,
       "evidence": [
@@ -1070,11 +1116,11 @@
     "library:verified_count": {
       "confidence": 1.0,
       "evidence": [
-        "registry:100"
+        "registry:106"
       ],
       "key": "library:verified_count",
       "kind": "observed",
-      "value": 100
+      "value": 106
     },
     "prediction:abs_sorted": {
       "confidence": 0.5,
@@ -1766,6 +1812,48 @@
       "confidence": 0.5,
       "evidence": [],
       "key": "prediction:g24_5",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:g25_0": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:g25_0",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:g25_1": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:g25_1",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:g25_2": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:g25_2",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:g25_3": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:g25_3",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:g25_4": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:g25_4",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:g25_5": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:g25_5",
       "kind": "prediction",
       "value": 0.5
     },
@@ -2650,6 +2738,60 @@
       "kind": "observed",
       "value": "(mul_k:-1 (@g19_3 x))"
     },
+    "skill:g25_0": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g25_0"
+      ],
+      "key": "skill:g25_0",
+      "kind": "observed",
+      "value": "(sort (map_mul:-1 x))"
+    },
+    "skill:g25_1": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g25_1"
+      ],
+      "key": "skill:g25_1",
+      "kind": "observed",
+      "value": "(filter_gt:-1 x)"
+    },
+    "skill:g25_2": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g25_2"
+      ],
+      "key": "skill:g25_2",
+      "kind": "observed",
+      "value": "(min (drop:2 x))"
+    },
+    "skill:g25_3": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g25_3"
+      ],
+      "key": "skill:g25_3",
+      "kind": "observed",
+      "value": "(map_abs (@g16_3 x))"
+    },
+    "skill:g25_4": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g25_4"
+      ],
+      "key": "skill:g25_4",
+      "kind": "observed",
+      "value": "(@g14_5 (map_abs x))"
+    },
+    "skill:g25_5": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g25_5"
+      ],
+      "key": "skill:g25_5",
+      "kind": "observed",
+      "value": "(sum (filter_gt:2 x))"
+    },
     "skill:odds_asc": {
       "confidence": 1.0,
       "evidence": [
@@ -3007,6 +3149,10 @@
         "learn:g23_0:small": [
           1.0,
           0.0
+        ],
+        "learn:g25_1:small": [
+          1.0,
+          0.0
         ]
       },
       "family:gen_d2": {
@@ -3131,6 +3277,18 @@
           0.0
         ],
         "learn:g24_2:small": [
+          1.0,
+          0.0
+        ],
+        "learn:g25_0:small": [
+          1.0,
+          0.0
+        ],
+        "learn:g25_2:small": [
+          1.0,
+          0.0
+        ],
+        "learn:g25_5:small": [
           1.0,
           0.0
         ]
@@ -3309,6 +3467,14 @@
           1.0
         ],
         "learn:g24_4:small": [
+          1.0,
+          0.0
+        ],
+        "learn:g25_3:small": [
+          1.0,
+          0.0
+        ],
+        "learn:g25_4:small": [
           1.0,
           0.0
         ]
@@ -4177,6 +4343,42 @@
       },
       "task:g24_5": {
         "learn:g24_5:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g25_0": {
+        "learn:g25_0:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g25_1": {
+        "learn:g25_1:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g25_2": {
+        "learn:g25_2:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g25_3": {
+        "learn:g25_3:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g25_4": {
+        "learn:g25_4:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g25_5": {
+        "learn:g25_5:small": [
           1.0,
           0.0
         ]
@@ -5414,6 +5616,48 @@
         "predicted": 0.5,
         "success": true,
         "task": "g24_3"
+      },
+      {
+        "action": "learn:g25_0:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "g25_0"
+      },
+      {
+        "action": "learn:g25_1:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "g25_1"
+      },
+      {
+        "action": "learn:g25_2:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "g25_2"
+      },
+      {
+        "action": "learn:g25_3:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "g25_3"
+      },
+      {
+        "action": "learn:g25_4:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "g25_4"
+      },
+      {
+        "action": "learn:g25_5:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "g25_5"
       }
     ]
   }

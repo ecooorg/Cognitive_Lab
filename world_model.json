@@ -150,11 +150,11 @@
     "library:verified_count": {
       "confidence": 1.0,
       "evidence": [
-        "registry:29"
+        "registry:31"
       ],
       "key": "library:verified_count",
       "kind": "observed",
-      "value": 29
+      "value": 31
     },
     "prediction:abs_span": {
       "confidence": 0.5,
@@ -167,6 +167,13 @@
       "confidence": 0.5,
       "evidence": [],
       "key": "prediction:abs_top3",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:abs_top3_span": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:abs_top3_span",
       "kind": "prediction",
       "value": 0.5
     },
@@ -303,6 +310,13 @@
       "kind": "prediction",
       "value": 0.5
     },
+    "prediction:sum_abs_top3": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:sum_abs_top3",
+      "kind": "prediction",
+      "value": 0.5
+    },
     "prediction:sum_distinct_negatives": {
       "confidence": 0.5,
       "evidence": [],
@@ -397,6 +411,15 @@
       "key": "skill:abs_top3",
       "kind": "observed",
       "value": "(@top3_desc (map_abs x))"
+    },
+    "skill:abs_top3_span": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:abs_top3_span"
+      ],
+      "key": "skill:abs_top3_span",
+      "kind": "observed",
+      "value": "(@abs_span (@abs_top3 x))"
     },
     "skill:count_above_2": {
       "confidence": 1.0,
@@ -550,6 +573,15 @@
       "key": "skill:span_of_positives",
       "kind": "observed",
       "value": "(@span_of_negatives (map_mul:-1 x))"
+    },
+    "skill:sum_abs_top3": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:sum_abs_top3"
+      ],
+      "key": "skill:sum_abs_top3",
+      "kind": "observed",
+      "value": "(sum (@abs_top3 x))"
     },
     "skill:sum_distinct_negatives": {
       "confidence": 1.0,
@@ -758,6 +790,14 @@
         "learn:abs_top3:small": [
           1.0,
           0.0
+        ],
+        "learn:abs_top3_span:small": [
+          1.0,
+          0.0
+        ],
+        "learn:sum_abs_top3:small": [
+          1.0,
+          0.0
         ]
       },
       "family:heldout": {
@@ -812,6 +852,12 @@
       },
       "task:abs_top3": {
         "learn:abs_top3:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:abs_top3_span": {
+        "learn:abs_top3_span:small": [
           1.0,
           0.0
         ]
@@ -934,6 +980,12 @@
       },
       "task:span_of_positives": {
         "learn:span_of_positives:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:sum_abs_top3": {
+        "learn:sum_abs_top3:small": [
           1.0,
           0.0
         ]
@@ -1265,6 +1317,20 @@
         "predicted": 0.5,
         "success": true,
         "task": "abs_top3"
+      },
+      {
+        "action": "learn:abs_top3_span:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "abs_top3_span"
+      },
+      {
+        "action": "learn:sum_abs_top3:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "sum_abs_top3"
       }
     ]
   }

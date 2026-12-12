@@ -1,0 +1,81 @@
+{
+  "cost": {
+    "max_steps": 83
+  },
+  "counterexamples": [],
+  "depends_on": [
+    "sum_top3_unique"
+  ],
+  "evidence": {
+    "candidates": 3085,
+    "code_sha": "7bb2aa1978603a654407b42973e77d8264008f00",
+    "config_digest": "1451b992ec79347f7b72bbadbd0ec9ff1006d14d79d332c159226712314bf545",
+    "iterations": 1,
+    "learn_status": "converged",
+    "learner_version": "0.14.0",
+    "oracle_queries": 257,
+    "seed": 0
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 0,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "int",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(@sum_top3_unique (map_abs x))",
+  "skill_id": "sum_abs_top3_distinct",
+  "status": "verified",
+  "task_family": "fresh4",
+  "task_name": "sum_abs_top3_distinct",
+  "training_examples": [
+    {
+      "input": [
+        -5
+      ],
+      "output": 5
+    },
+    {
+      "input": [
+        -8,
+        7,
+        -1,
+        0,
+        -8
+      ],
+      "output": 16
+    },
+    {
+      "input": [
+        -4,
+        -4,
+        9,
+        2,
+        8,
+        8,
+        1,
+        -8,
+        0,
+        -7,
+        0
+      ],
+      "output": 24
+    }
+  ],
+  "version": 1
+}

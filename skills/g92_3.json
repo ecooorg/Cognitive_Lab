@@ -1,0 +1,96 @@
+{
+  "cost": {
+    "max_steps": 38
+  },
+  "counterexamples": [
+    {
+      "expected": -4,
+      "input": [
+        -9,
+        7
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [
+    "sum_of_odds"
+  ],
+  "evidence": {
+    "candidates": 19467,
+    "code_sha": "b83cc2b75dc162e85bfab1f74ea6a071e4f06410",
+    "config_digest": "46a415357f8a702436848ec783cc324571d1e4c65264e6c28893a676f4e7db17",
+    "iterations": 2,
+    "learn_status": "converged",
+    "learner_version": "0.22.0",
+    "oracle_queries": 279,
+    "seed": 91
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 91,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "int",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(mul_k:2 (@sum_of_odds x))",
+  "skill_id": "g92_3",
+  "status": "verified",
+  "task_family": "gen_d3",
+  "task_name": "g92_3",
+  "training_examples": [
+    {
+      "input": [
+        -5,
+        5,
+        -9,
+        8,
+        -2
+      ],
+      "output": -18
+    },
+    {
+      "input": [
+        7,
+        4,
+        7,
+        -6,
+        -1,
+        1,
+        -7,
+        -4,
+        0
+      ],
+      "output": 14
+    },
+    {
+      "input": [
+        3,
+        -2
+      ],
+      "output": 6
+    },
+    {
+      "input": [
+        -9,
+        7
+      ],
+      "output": -4
+    }
+  ],
+  "version": 1
+}

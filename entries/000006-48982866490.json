@@ -1,0 +1,122 @@
+{
+  "hash": "9fcf570da93d5e49469bf0a8b27dd9e73a0f7b6e92ede4c3c753b2560a968afd",
+  "kind": "experiment",
+  "payload": {
+    "actions": [
+      {
+        "candidates": 1705,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5,
+        "program": "(@count_distinct (filter_odd x))",
+        "success": true,
+        "task": "count_distinct_odds",
+        "tier": "small"
+      },
+      {
+        "candidates": 2336,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5,
+        "program": "(@span_of_evens (map_add:1 x))",
+        "success": true,
+        "task": "span_of_odds",
+        "tier": "small"
+      },
+      {
+        "candidates": 2309,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5,
+        "program": "(@sum_of_odds (unique x))",
+        "success": true,
+        "task": "sum_distinct_odds",
+        "tier": "small"
+      },
+      {
+        "candidates": 1224,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5,
+        "program": "(len (filter_even x))",
+        "success": true,
+        "task": "count_even",
+        "tier": "small"
+      },
+      {
+        "candidates": 153,
+        "learn_status": "converged",
+        "oracle_queries": 274,
+        "predicted": 0.5,
+        "program": "(reverse (@odds_asc x))",
+        "success": true,
+        "task": "odds_desc",
+        "tier": "small"
+      },
+      {
+        "candidates": 20000,
+        "learn_status": "budget",
+        "oracle_queries": 3,
+        "predicted": 0.5,
+        "program": null,
+        "success": false,
+        "task": "second_smallest_distinct",
+        "tier": "small"
+      },
+      {
+        "candidates": 60000,
+        "learn_status": "budget",
+        "oracle_queries": 23,
+        "predicted": 0.5,
+        "program": null,
+        "success": false,
+        "task": "second_smallest_distinct",
+        "tier": "large"
+      }
+    ],
+    "calibration": {
+      "brier": 0.25,
+      "count": 34,
+      "table": [
+        {
+          "count": 34.0,
+          "high": 0.6,
+          "low": 0.4,
+          "mean_predicted": 0.5,
+          "observed_rate": 0.7941176470588235
+        }
+      ]
+    },
+    "code_sha": "e389219ecbecdee9661495b0c76030fbbbb7791b",
+    "config_digest": "6d308f2e37f2e1315cd44a6d029949cf4c7b7ab8edd54b6fa2b317b722a90d8c",
+    "result_digest": "ba8bc1fd0d2c9bd87453437dcbe5acce7261c70fc7d3f67e127980982c4a41ef",
+    "seed": 5,
+    "skills": [
+      {
+        "digest": "df332701520e91db21e211b0502c63c74398602bd8229ef817701f4c70e3dac2",
+        "skill_id": "count_distinct_odds"
+      },
+      {
+        "digest": "edaf5b2a48fa3112f77ea3b50060c7d36ec4f661099dd54eac1e17ae95780e5d",
+        "skill_id": "span_of_odds"
+      },
+      {
+        "digest": "e599392208ead589729bd18267a2f9d92446952573e1b844c7eff881b2241e2f",
+        "skill_id": "sum_distinct_odds"
+      },
+      {
+        "digest": "4d5feccfc5e1463a89594a9bfec6f6e517b58f2dbfca9bab95f1839e373e5425",
+        "skill_id": "count_even"
+      },
+      {
+        "digest": "84c5c3057557fd3cf1ab338515457f54afe0dafc9b9ab28dbbe6ea354d03d01f",
+        "skill_id": "odds_desc"
+      }
+    ]
+  },
+  "prev_hash": "28471b14daa9470d79be713ba11c105c3f9f37fe095df9a781589e8a876df8ce",
+  "recorded_at": "2026-12-12T14:01:08.942743+00:00",
+  "run_id": "48982866490",
+  "schema": "ace-ledger-entry@1",
+  "seq": 6
+}

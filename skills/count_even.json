@@ -1,0 +1,76 @@
+{
+  "cost": {
+    "max_steps": 24
+  },
+  "counterexamples": [],
+  "depends_on": [],
+  "evidence": {
+    "candidates": 1224,
+    "code_sha": "e389219ecbecdee9661495b0c76030fbbbb7791b",
+    "config_digest": "6d308f2e37f2e1315cd44a6d029949cf4c7b7ab8edd54b6fa2b317b722a90d8c",
+    "iterations": 1,
+    "learn_status": "converged",
+    "learner_version": "0.10.0",
+    "oracle_queries": 257,
+    "seed": 5
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 5,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "int",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(len (filter_even x))",
+  "skill_id": "count_even",
+  "status": "verified",
+  "task_family": "fresh3",
+  "task_name": "count_even",
+  "training_examples": [
+    {
+      "input": [
+        2,
+        -6,
+        5,
+        -6,
+        -2,
+        -8,
+        3
+      ],
+      "output": 5
+    },
+    {
+      "input": [
+        5,
+        -9,
+        -5,
+        -4,
+        7
+      ],
+      "output": 1
+    },
+    {
+      "input": [
+        -7,
+        3
+      ],
+      "output": 0
+    }
+  ],
+  "version": 1
+}

@@ -12,6 +12,42 @@
         -9
       ]
     },
+    "counterexample:odds_desc:-9_-1": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:odds_desc"
+      ],
+      "key": "counterexample:odds_desc:-9_-1",
+      "kind": "counterexample",
+      "value": [
+        -9,
+        -1
+      ]
+    },
+    "counterexample:second_smallest_distinct:-5": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:second_smallest_distinct"
+      ],
+      "key": "counterexample:second_smallest_distinct:-5",
+      "kind": "counterexample",
+      "value": [
+        -5
+      ]
+    },
+    "counterexample:second_smallest_distinct:-9_-5_-7": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:second_smallest_distinct"
+      ],
+      "key": "counterexample:second_smallest_distinct:-9_-5_-7",
+      "kind": "counterexample",
+      "value": [
+        -9,
+        -5,
+        -7
+      ]
+    },
     "counterexample:span_of_negatives:-7_-5": {
       "confidence": 1.0,
       "evidence": [
@@ -72,6 +108,15 @@
       "kind": "observed",
       "value": 60000
     },
+    "exhausted:second_smallest_distinct": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:second_smallest_distinct"
+      ],
+      "key": "exhausted:second_smallest_distinct",
+      "kind": "observed",
+      "value": 60000
+    },
     "exhausted:sum_top2_unique": {
       "confidence": 1.0,
       "evidence": [
@@ -93,11 +138,11 @@
     "library:verified_count": {
       "confidence": 1.0,
       "evidence": [
-        "registry:22"
+        "registry:27"
       ],
       "key": "library:verified_count",
       "kind": "observed",
-      "value": 22
+      "value": 27
     },
     "prediction:count_above_2": {
       "confidence": 0.5,
@@ -124,6 +169,20 @@
       "confidence": 0.5,
       "evidence": [],
       "key": "prediction:count_distinct_negatives",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:count_distinct_odds": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:count_distinct_odds",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:count_even": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:count_even",
       "kind": "prediction",
       "value": 0.5
     },
@@ -162,10 +221,24 @@
       "kind": "prediction",
       "value": 0.5
     },
+    "prediction:odds_desc": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:odds_desc",
+      "kind": "prediction",
+      "value": 0.5
+    },
     "prediction:second_largest_distinct": {
       "confidence": 0.5,
       "evidence": [],
       "key": "prediction:second_largest_distinct",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:second_smallest_distinct": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:second_smallest_distinct",
       "kind": "prediction",
       "value": 0.5
     },
@@ -190,6 +263,13 @@
       "kind": "prediction",
       "value": 0.5
     },
+    "prediction:span_of_odds": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:span_of_odds",
+      "kind": "prediction",
+      "value": 0.5
+    },
     "prediction:span_of_positives": {
       "confidence": 0.5,
       "evidence": [],
@@ -201,6 +281,13 @@
       "confidence": 0.5,
       "evidence": [],
       "key": "prediction:sum_distinct_negatives",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:sum_distinct_odds": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:sum_distinct_odds",
       "kind": "prediction",
       "value": 0.5
     },
@@ -303,6 +390,24 @@
       "kind": "observed",
       "value": "(@count_distinct (filter_lt:0 x))"
     },
+    "skill:count_distinct_odds": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:count_distinct_odds"
+      ],
+      "key": "skill:count_distinct_odds",
+      "kind": "observed",
+      "value": "(@count_distinct (filter_odd x))"
+    },
+    "skill:count_even": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:count_even"
+      ],
+      "key": "skill:count_even",
+      "kind": "observed",
+      "value": "(len (filter_even x))"
+    },
     "skill:count_negatives": {
       "confidence": 1.0,
       "evidence": [
@@ -348,6 +453,15 @@
       "kind": "observed",
       "value": "(sort (filter_odd x))"
     },
+    "skill:odds_desc": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:odds_desc"
+      ],
+      "key": "skill:odds_desc",
+      "kind": "observed",
+      "value": "(reverse (@odds_asc x))"
+    },
     "skill:sorted_unique": {
       "confidence": 1.0,
       "evidence": [
@@ -375,6 +489,15 @@
       "kind": "observed",
       "value": "(@value_span (filter_lt:0 x))"
     },
+    "skill:span_of_odds": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:span_of_odds"
+      ],
+      "key": "skill:span_of_odds",
+      "kind": "observed",
+      "value": "(@span_of_evens (map_add:1 x))"
+    },
     "skill:span_of_positives": {
       "confidence": 1.0,
       "evidence": [
@@ -392,6 +515,15 @@
       "key": "skill:sum_distinct_negatives",
       "kind": "observed",
       "value": "(@sum_negatives (unique x))"
+    },
+    "skill:sum_distinct_odds": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:sum_distinct_odds"
+      ],
+      "key": "skill:sum_distinct_odds",
+      "kind": "observed",
+      "value": "(@sum_of_odds (unique x))"
     },
     "skill:sum_distinct_positives": {
       "confidence": 1.0,
@@ -544,6 +676,36 @@
           0.0
         ]
       },
+      "family:fresh3": {
+        "learn:count_distinct_odds:small": [
+          1.0,
+          0.0
+        ],
+        "learn:count_even:small": [
+          1.0,
+          0.0
+        ],
+        "learn:odds_desc:small": [
+          1.0,
+          0.0
+        ],
+        "learn:second_smallest_distinct:large": [
+          0.0,
+          1.0
+        ],
+        "learn:second_smallest_distinct:small": [
+          0.0,
+          1.0
+        ],
+        "learn:span_of_odds:small": [
+          1.0,
+          0.0
+        ],
+        "learn:sum_distinct_odds:small": [
+          1.0,
+          0.0
+        ]
+      },
       "family:heldout": {
         "learn:count_distinct:small": [
           1.0,
@@ -612,6 +774,18 @@
           0.0
         ]
       },
+      "task:count_distinct_odds": {
+        "learn:count_distinct_odds:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:count_even": {
+        "learn:count_even:small": [
+          1.0,
+          0.0
+        ]
+      },
       "task:count_negatives": {
         "learn:count_negatives:small": [
           1.0,
@@ -642,12 +816,28 @@
           0.0
         ]
       },
+      "task:odds_desc": {
+        "learn:odds_desc:small": [
+          1.0,
+          0.0
+        ]
+      },
       "task:second_largest_distinct": {
         "learn:second_largest_distinct:large": [
           0.0,
           1.0
         ],
         "learn:second_largest_distinct:small": [
+          0.0,
+          1.0
+        ]
+      },
+      "task:second_smallest_distinct": {
+        "learn:second_smallest_distinct:large": [
+          0.0,
+          1.0
+        ],
+        "learn:second_smallest_distinct:small": [
           0.0,
           1.0
         ]
@@ -670,6 +860,12 @@
           0.0
         ]
       },
+      "task:span_of_odds": {
+        "learn:span_of_odds:small": [
+          1.0,
+          0.0
+        ]
+      },
       "task:span_of_positives": {
         "learn:span_of_positives:small": [
           1.0,
@@ -678,6 +874,12 @@
       },
       "task:sum_distinct_negatives": {
         "learn:sum_distinct_negatives:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:sum_distinct_odds": {
+        "learn:sum_distinct_odds:small": [
           1.0,
           0.0
         ]
@@ -934,6 +1136,55 @@
         "predicted": 0.5,
         "success": true,
         "task": "sum_of_odds"
+      },
+      {
+        "action": "learn:count_distinct_odds:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "count_distinct_odds"
+      },
+      {
+        "action": "learn:span_of_odds:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "span_of_odds"
+      },
+      {
+        "action": "learn:sum_distinct_odds:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "sum_distinct_odds"
+      },
+      {
+        "action": "learn:count_even:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "count_even"
+      },
+      {
+        "action": "learn:odds_desc:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "odds_desc"
+      },
+      {
+        "action": "learn:second_smallest_distinct:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": false,
+        "task": "second_smallest_distinct"
+      },
+      {
+        "action": "learn:second_smallest_distinct:large",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": false,
+        "task": "second_smallest_distinct"
       }
     ]
   }

@@ -1,0 +1,80 @@
+{
+  "cost": {
+    "max_steps": 44
+  },
+  "counterexamples": [],
+  "depends_on": [
+    "sum_of_odds"
+  ],
+  "evidence": {
+    "candidates": 2309,
+    "code_sha": "e389219ecbecdee9661495b0c76030fbbbb7791b",
+    "config_digest": "6d308f2e37f2e1315cd44a6d029949cf4c7b7ab8edd54b6fa2b317b722a90d8c",
+    "iterations": 1,
+    "learn_status": "converged",
+    "learner_version": "0.10.0",
+    "oracle_queries": 257,
+    "seed": 5
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 5,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "int",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(@sum_of_odds (unique x))",
+  "skill_id": "sum_distinct_odds",
+  "status": "verified",
+  "task_family": "fresh3",
+  "task_name": "sum_distinct_odds",
+  "training_examples": [
+    {
+      "input": [
+        9,
+        -5,
+        5,
+        -2,
+        -8,
+        -1,
+        7,
+        -5,
+        1,
+        4,
+        -5
+      ],
+      "output": 16
+    },
+    {
+      "input": [
+        3
+      ],
+      "output": 3
+    },
+    {
+      "input": [
+        -2,
+        7,
+        8,
+        6
+      ],
+      "output": 7
+    }
+  ],
+  "version": 1
+}

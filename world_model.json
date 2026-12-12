@@ -24,6 +24,42 @@
         -9
       ]
     },
+    "counterexample:count_distinct_mod3:-3_6": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:count_distinct_mod3"
+      ],
+      "key": "counterexample:count_distinct_mod3:-3_6",
+      "kind": "counterexample",
+      "value": [
+        -3,
+        6
+      ]
+    },
+    "counterexample:count_distinct_mod3:-4_-4": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:count_distinct_mod3"
+      ],
+      "key": "counterexample:count_distinct_mod3:-4_-4",
+      "kind": "counterexample",
+      "value": [
+        -4,
+        -4
+      ]
+    },
+    "counterexample:count_distinct_mod3:-9_0": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:count_distinct_mod3"
+      ],
+      "key": "counterexample:count_distinct_mod3:-9_0",
+      "kind": "counterexample",
+      "value": [
+        -9,
+        0
+      ]
+    },
     "counterexample:odds_desc:-9_-1": {
       "confidence": 1.0,
       "evidence": [
@@ -150,11 +186,11 @@
     "library:verified_count": {
       "confidence": 1.0,
       "evidence": [
-        "registry:33"
+        "registry:35"
       ],
       "key": "library:verified_count",
       "kind": "observed",
-      "value": 33
+      "value": 35
     },
     "prediction:abs_sorted": {
       "confidence": 0.5,
@@ -202,6 +238,13 @@
       "confidence": 0.5,
       "evidence": [],
       "key": "prediction:count_distinct_evens",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:count_distinct_mod3": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:count_distinct_mod3",
       "kind": "prediction",
       "value": 0.5
     },
@@ -401,6 +444,13 @@
       "kind": "prediction",
       "value": 0.5
     },
+    "prediction:top3_mod3_desc": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:top3_mod3_desc",
+      "kind": "prediction",
+      "value": 0.5
+    },
     "prediction:value_span": {
       "confidence": 0.5,
       "evidence": [],
@@ -470,6 +520,15 @@
       "key": "skill:count_distinct_evens",
       "kind": "observed",
       "value": "(@count_distinct (filter_even x))"
+    },
+    "skill:count_distinct_mod3": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:count_distinct_mod3"
+      ],
+      "key": "skill:count_distinct_mod3",
+      "kind": "observed",
+      "value": "(@count_distinct (map_mod:3 x))"
     },
     "skill:count_distinct_negatives": {
       "confidence": 1.0,
@@ -696,6 +755,15 @@
       "kind": "observed",
       "value": "(take:3 (reverse (sort x)))"
     },
+    "skill:top3_mod3_desc": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:top3_mod3_desc"
+      ],
+      "key": "skill:top3_mod3_desc",
+      "kind": "observed",
+      "value": "(@abs_top3 (map_mod:3 x))"
+    },
     "skill:value_span": {
       "confidence": 1.0,
       "evidence": [
@@ -840,6 +908,16 @@
           0.0
         ]
       },
+      "family:fresh5": {
+        "learn:count_distinct_mod3:small": [
+          1.0,
+          0.0
+        ],
+        "learn:top3_mod3_desc:small": [
+          1.0,
+          0.0
+        ]
+      },
       "family:heldout": {
         "learn:count_distinct:small": [
           1.0,
@@ -922,6 +1000,12 @@
       },
       "task:count_distinct_evens": {
         "learn:count_distinct_evens:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:count_distinct_mod3": {
+        "learn:count_distinct_mod3:small": [
           1.0,
           0.0
         ]
@@ -1106,6 +1190,12 @@
       },
       "task:top3_desc": {
         "learn:top3_desc:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:top3_mod3_desc": {
+        "learn:top3_mod3_desc:small": [
           1.0,
           0.0
         ]
@@ -1397,6 +1487,20 @@
         "predicted": 0.5,
         "success": true,
         "task": "abs_sorted"
+      },
+      {
+        "action": "learn:count_distinct_mod3:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "count_distinct_mod3"
+      },
+      {
+        "action": "learn:top3_mod3_desc:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "top3_mod3_desc"
       }
     ]
   }

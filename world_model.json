@@ -877,6 +877,52 @@
         -4
       ]
     },
+    "counterexample:g29_3:-4": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g29_3"
+      ],
+      "key": "counterexample:g29_3:-4",
+      "kind": "counterexample",
+      "value": [
+        -4
+      ]
+    },
+    "counterexample:g29_3:2": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g29_3"
+      ],
+      "key": "counterexample:g29_3:2",
+      "kind": "counterexample",
+      "value": [
+        2
+      ]
+    },
+    "counterexample:g29_3:4_6_-2": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g29_3"
+      ],
+      "key": "counterexample:g29_3:4_6_-2",
+      "kind": "counterexample",
+      "value": [
+        4,
+        6,
+        -2
+      ]
+    },
+    "counterexample:g29_3:8": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g29_3"
+      ],
+      "key": "counterexample:g29_3:8",
+      "kind": "counterexample",
+      "value": [
+        8
+      ]
+    },
     "counterexample:odds_desc:-9_-1": {
       "confidence": 1.0,
       "evidence": [
@@ -1252,6 +1298,42 @@
       "kind": "observed",
       "value": 60000
     },
+    "exhausted:g29_0": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g29_0"
+      ],
+      "key": "exhausted:g29_0",
+      "kind": "observed",
+      "value": 60000
+    },
+    "exhausted:g29_3": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g29_3"
+      ],
+      "key": "exhausted:g29_3",
+      "kind": "observed",
+      "value": 60000
+    },
+    "exhausted:g29_4": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g29_4"
+      ],
+      "key": "exhausted:g29_4",
+      "kind": "observed",
+      "value": 60000
+    },
+    "exhausted:g29_5": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g29_5"
+      ],
+      "key": "exhausted:g29_5",
+      "kind": "observed",
+      "value": 60000
+    },
     "exhausted:second_largest_distinct": {
       "confidence": 1.0,
       "evidence": [
@@ -1291,11 +1373,11 @@
     "library:verified_count": {
       "confidence": 1.0,
       "evidence": [
-        "registry:121"
+        "registry:123"
       ],
       "key": "library:verified_count",
       "kind": "observed",
-      "value": 121
+      "value": 123
     },
     "prediction:abs_sorted": {
       "confidence": 0.5,
@@ -2155,6 +2237,48 @@
       "confidence": 0.5,
       "evidence": [],
       "key": "prediction:g28_5",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:g29_0": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:g29_0",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:g29_1": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:g29_1",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:g29_2": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:g29_2",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:g29_3": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:g29_3",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:g29_4": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:g29_4",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:g29_5": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:g29_5",
       "kind": "prediction",
       "value": 0.5
     },
@@ -3228,6 +3352,24 @@
       "kind": "observed",
       "value": "(unique (@g28_4 x))"
     },
+    "skill:g29_1": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g29_1"
+      ],
+      "key": "skill:g29_1",
+      "kind": "observed",
+      "value": "(map_mul:2 x)"
+    },
+    "skill:g29_2": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g29_2"
+      ],
+      "key": "skill:g29_2",
+      "kind": "observed",
+      "value": "(map_mod:3 (map_mul:2 x))"
+    },
     "skill:odds_asc": {
       "confidence": 1.0,
       "evidence": [
@@ -3597,6 +3739,10 @@
         "learn:g28_3:small": [
           1.0,
           0.0
+        ],
+        "learn:g29_1:small": [
+          1.0,
+          0.0
         ]
       },
       "family:gen_d2": {
@@ -3751,6 +3897,26 @@
         "learn:g28_4:small": [
           1.0,
           0.0
+        ],
+        "learn:g29_0:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g29_0:small": [
+          0.0,
+          1.0
+        ],
+        "learn:g29_2:small": [
+          1.0,
+          0.0
+        ],
+        "learn:g29_4:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g29_4:small": [
+          0.0,
+          1.0
         ]
       },
       "family:gen_d3": {
@@ -3985,6 +4151,14 @@
         "learn:g28_5:small": [
           1.0,
           0.0
+        ],
+        "learn:g29_5:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g29_5:small": [
+          0.0,
+          1.0
         ]
       },
       "family:gen_d4": {
@@ -4119,6 +4293,14 @@
         "learn:g28_2:small": [
           1.0,
           0.0
+        ],
+        "learn:g29_3:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g29_3:small": [
+          0.0,
+          1.0
         ]
       },
       "family:heldout": {
@@ -5029,6 +5211,58 @@
         "learn:g28_5:small": [
           1.0,
           0.0
+        ]
+      },
+      "task:g29_0": {
+        "learn:g29_0:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g29_0:small": [
+          0.0,
+          1.0
+        ]
+      },
+      "task:g29_1": {
+        "learn:g29_1:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g29_2": {
+        "learn:g29_2:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g29_3": {
+        "learn:g29_3:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g29_3:small": [
+          0.0,
+          1.0
+        ]
+      },
+      "task:g29_4": {
+        "learn:g29_4:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g29_4:small": [
+          0.0,
+          1.0
+        ]
+      },
+      "task:g29_5": {
+        "learn:g29_5:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g29_5:small": [
+          0.0,
+          1.0
         ]
       },
       "task:odds_asc": {
@@ -6460,6 +6694,76 @@
         "predicted": 0.5,
         "success": false,
         "task": "g28_0"
+      },
+      {
+        "action": "learn:g29_0:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": false,
+        "task": "g29_0"
+      },
+      {
+        "action": "learn:g29_1:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "g29_1"
+      },
+      {
+        "action": "learn:g29_2:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "g29_2"
+      },
+      {
+        "action": "learn:g29_3:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": false,
+        "task": "g29_3"
+      },
+      {
+        "action": "learn:g29_4:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": false,
+        "task": "g29_4"
+      },
+      {
+        "action": "learn:g29_5:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": false,
+        "task": "g29_5"
+      },
+      {
+        "action": "learn:g29_0:large",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": false,
+        "task": "g29_0"
+      },
+      {
+        "action": "learn:g29_3:large",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": false,
+        "task": "g29_3"
+      },
+      {
+        "action": "learn:g29_4:large",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": false,
+        "task": "g29_4"
+      },
+      {
+        "action": "learn:g29_5:large",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": false,
+        "task": "g29_5"
       }
     ]
   }

@@ -1,0 +1,116 @@
+{
+  "hash": "5ebf943fe051f2fc7532125ea23167c2c3505fcc51820a719149110df64d904b",
+  "kind": "experiment",
+  "payload": {
+    "actions": [
+      {
+        "candidates": 1675,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5,
+        "program": "(@count_distinct (filter_even x))",
+        "success": true,
+        "task": "count_distinct_evens",
+        "tier": "small"
+      },
+      {
+        "candidates": 1170,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5,
+        "program": "(len (filter_lt:0 x))",
+        "success": true,
+        "task": "count_negatives",
+        "tier": "small"
+      },
+      {
+        "candidates": 77,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5,
+        "program": "(sort (filter_odd x))",
+        "success": true,
+        "task": "odds_asc",
+        "tier": "small"
+      },
+      {
+        "candidates": 3300,
+        "learn_status": "converged",
+        "oracle_queries": 266,
+        "predicted": 0.5,
+        "program": "(@value_span (filter_lt:0 x))",
+        "success": true,
+        "task": "span_of_negatives",
+        "tier": "small"
+      },
+      {
+        "candidates": 1779,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5,
+        "program": "(@sum_negatives (unique x))",
+        "success": true,
+        "task": "sum_distinct_negatives",
+        "tier": "small"
+      },
+      {
+        "candidates": 1105,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5,
+        "program": "(sum (filter_gt:0 x))",
+        "success": true,
+        "task": "sum_positives",
+        "tier": "small"
+      }
+    ],
+    "calibration": {
+      "brier": 0.25,
+      "count": 21,
+      "table": [
+        {
+          "count": 21.0,
+          "high": 0.6,
+          "low": 0.4,
+          "mean_predicted": 0.5,
+          "observed_rate": 0.7619047619047619
+        }
+      ]
+    },
+    "code_sha": "497478df1c1f621b771e3c87982bac97fd3a545c",
+    "config_digest": "42fcc8f5007cf7dd67ff86044eaf21484caa9d3f379abcb1c4caeaa7e2bc5a6f",
+    "result_digest": "c552c7ed1fefd99c0b3c778d8c0af918e0590c2acabd201b119e1e7c4b8aafc4",
+    "seed": 3,
+    "skills": [
+      {
+        "digest": "274df2eae6fd313c5d2915975be90d83ae4a56f5433bf5dc483b5845cc0d5c60",
+        "skill_id": "count_distinct_evens"
+      },
+      {
+        "digest": "de9765848ac14aef63e5348b23cb02530e3b3b3ba95ced2ad9b794eea2713117",
+        "skill_id": "count_negatives"
+      },
+      {
+        "digest": "94d408effbcf89e9ebca5deb069b309be68632b8d9f3a2e2222b3380ef883526",
+        "skill_id": "odds_asc"
+      },
+      {
+        "digest": "606cec6541a1cdbc396d84d6cf398d84530d2267a86c0da27023a013735806f4",
+        "skill_id": "span_of_negatives"
+      },
+      {
+        "digest": "a114457b963bffe3cbb48c2e9d117afe7cbe78efc18c00f2f8165afe7e2cd826",
+        "skill_id": "sum_distinct_negatives"
+      },
+      {
+        "digest": "98b5772f26653d963dd81f3d99f13e5146c612853ea6865476f47ad3dfd299b6",
+        "skill_id": "sum_positives"
+      }
+    ]
+  },
+  "prev_hash": "c21c5bdd4ef32d452be705fddd9107be38f4b70cef5ba99701275e3b8c23fa34",
+  "recorded_at": "2026-12-12T12:48:32.496622+00:00",
+  "run_id": "48976063115",
+  "schema": "ace-ledger-entry@1",
+  "seq": 4
+}

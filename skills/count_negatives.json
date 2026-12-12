@@ -1,0 +1,73 @@
+{
+  "cost": {
+    "max_steps": 23
+  },
+  "counterexamples": [],
+  "depends_on": [],
+  "evidence": {
+    "candidates": 1170,
+    "code_sha": "497478df1c1f621b771e3c87982bac97fd3a545c",
+    "config_digest": "42fcc8f5007cf7dd67ff86044eaf21484caa9d3f379abcb1c4caeaa7e2bc5a6f",
+    "iterations": 1,
+    "learn_status": "converged",
+    "learner_version": "0.7.0",
+    "oracle_queries": 257,
+    "seed": 3
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 3,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "int",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(len (filter_lt:0 x))",
+  "skill_id": "count_negatives",
+  "status": "verified",
+  "task_family": "fresh",
+  "task_name": "count_negatives",
+  "training_examples": [
+    {
+      "input": [
+        -3,
+        -7,
+        7,
+        8,
+        7,
+        -2,
+        6,
+        -9,
+        0,
+        -3,
+        8
+      ],
+      "output": 5
+    },
+    {
+      "input": [],
+      "output": 0
+    },
+    {
+      "input": [
+        -2
+      ],
+      "output": 1
+    }
+  ],
+  "version": 1
+}

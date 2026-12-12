@@ -1,0 +1,83 @@
+{
+  "cost": {
+    "max_steps": 41
+  },
+  "counterexamples": [],
+  "depends_on": [
+    "count_distinct"
+  ],
+  "evidence": {
+    "candidates": 1675,
+    "code_sha": "497478df1c1f621b771e3c87982bac97fd3a545c",
+    "config_digest": "42fcc8f5007cf7dd67ff86044eaf21484caa9d3f379abcb1c4caeaa7e2bc5a6f",
+    "iterations": 1,
+    "learn_status": "converged",
+    "learner_version": "0.7.0",
+    "oracle_queries": 257,
+    "seed": 3
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 3,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "int",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(@count_distinct (filter_even x))",
+  "skill_id": "count_distinct_evens",
+  "status": "verified",
+  "task_family": "fresh",
+  "task_name": "count_distinct_evens",
+  "training_examples": [
+    {
+      "input": [
+        -6,
+        7,
+        -3,
+        2,
+        9,
+        -8
+      ],
+      "output": 3
+    },
+    {
+      "input": [
+        -8,
+        -3,
+        -6,
+        1,
+        -6,
+        9,
+        0
+      ],
+      "output": 3
+    },
+    {
+      "input": [
+        -9,
+        -7,
+        7,
+        5,
+        9,
+        -9
+      ],
+      "output": 0
+    }
+  ],
+  "version": 1
+}

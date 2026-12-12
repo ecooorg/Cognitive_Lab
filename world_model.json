@@ -1,6 +1,18 @@
 {
   "schema": "ace-world-model@1",
   "state": {
+    "counterexample:abs_span:0_4": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:abs_span"
+      ],
+      "key": "counterexample:abs_span:0_4",
+      "kind": "counterexample",
+      "value": [
+        0,
+        4
+      ]
+    },
     "counterexample:count_above_2:-9": {
       "confidence": 1.0,
       "evidence": [
@@ -138,11 +150,25 @@
     "library:verified_count": {
       "confidence": 1.0,
       "evidence": [
-        "registry:27"
+        "registry:29"
       ],
       "key": "library:verified_count",
       "kind": "observed",
-      "value": 27
+      "value": 29
+    },
+    "prediction:abs_span": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:abs_span",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:abs_top3": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:abs_top3",
+      "kind": "prediction",
+      "value": 0.5
     },
     "prediction:count_above_2": {
       "confidence": 0.5,
@@ -353,6 +379,24 @@
       "key": "prediction:value_span",
       "kind": "prediction",
       "value": 0.5
+    },
+    "skill:abs_span": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:abs_span"
+      ],
+      "key": "skill:abs_span",
+      "kind": "observed",
+      "value": "(@value_span (map_abs x))"
+    },
+    "skill:abs_top3": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:abs_top3"
+      ],
+      "key": "skill:abs_top3",
+      "kind": "observed",
+      "value": "(@top3_desc (map_abs x))"
     },
     "skill:count_above_2": {
       "confidence": 1.0,
@@ -706,6 +750,16 @@
           0.0
         ]
       },
+      "family:fresh4": {
+        "learn:abs_span:small": [
+          1.0,
+          0.0
+        ],
+        "learn:abs_top3:small": [
+          1.0,
+          0.0
+        ]
+      },
       "family:heldout": {
         "learn:count_distinct:small": [
           1.0,
@@ -746,6 +800,18 @@
           0.0
         ],
         "learn:top3_desc:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:abs_span": {
+        "learn:abs_span:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:abs_top3": {
+        "learn:abs_top3:small": [
           1.0,
           0.0
         ]
@@ -1185,6 +1251,20 @@
         "predicted": 0.5,
         "success": false,
         "task": "second_smallest_distinct"
+      },
+      {
+        "action": "learn:abs_span:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "abs_span"
+      },
+      {
+        "action": "learn:abs_top3:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "abs_top3"
       }
     ]
   }

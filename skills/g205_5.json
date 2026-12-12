@@ -1,0 +1,105 @@
+{
+  "cost": {
+    "max_steps": 23
+  },
+  "counterexamples": [
+    {
+      "expected": 0,
+      "input": [
+        -3
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": 8,
+      "input": [
+        9,
+        8
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [],
+  "evidence": {
+    "candidates": 18768,
+    "code_sha": "d17b83ce34fd69bcd3f2409109721d8de8c32c62",
+    "config_digest": "0dd645a266bc4ea437ab2faeee7a50630f496ad8f074528f855ec05d04acfbcb",
+    "iterations": 3,
+    "learn_status": "converged",
+    "learner_version": "0.23.0",
+    "oracle_queries": 293,
+    "seed": 204
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 204,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "int",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(min (filter_gt:2 x))",
+  "skill_id": "g205_5",
+  "status": "verified",
+  "task_family": "gen_d3",
+  "task_name": "g205_5",
+  "training_examples": [
+    {
+      "input": [
+        5,
+        1,
+        9,
+        -8,
+        -1,
+        0,
+        -2
+      ],
+      "output": 5
+    },
+    {
+      "input": [],
+      "output": 0
+    },
+    {
+      "input": [
+        2,
+        -1,
+        4,
+        -7,
+        2,
+        -3,
+        -9,
+        9
+      ],
+      "output": 4
+    },
+    {
+      "input": [
+        -3
+      ],
+      "output": 0
+    },
+    {
+      "input": [
+        9,
+        8
+      ],
+      "output": 8
+    }
+  ],
+  "version": 1
+}

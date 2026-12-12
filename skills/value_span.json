@@ -1,0 +1,80 @@
+{
+  "cost": {
+    "max_steps": 27
+  },
+  "counterexamples": [],
+  "depends_on": [],
+  "evidence": {
+    "candidates": 19853,
+    "code_sha": "9a00f4f67f566b6d864e15506d1d37c29739fac0",
+    "config_digest": "47bd79807cc2acf820b604ed01fbc8a685059e6f0265aea855d6d86946d1de88",
+    "iterations": 1,
+    "learn_status": "converged",
+    "learner_version": "0.2.0",
+    "oracle_queries": 257,
+    "seed": 0
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 0,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "int",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(sub (max x) (min x))",
+  "skill_id": "value_span",
+  "status": "verified",
+  "task_family": "aggregate",
+  "task_name": "value_span",
+  "training_examples": [
+    {
+      "input": [
+        5,
+        3,
+        5,
+        5,
+        -6,
+        -1,
+        -9,
+        4,
+        9,
+        4
+      ],
+      "output": 18
+    },
+    {
+      "input": [
+        8,
+        -7
+      ],
+      "output": 15
+    },
+    {
+      "input": [
+        6,
+        -2,
+        -1,
+        7,
+        3,
+        -5
+      ],
+      "output": 12
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,285 @@
+{
+  "schema": "ace-world-model@1",
+  "state": {
+    "counterexample:count_above_2:-9": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:count_above_2"
+      ],
+      "key": "counterexample:count_above_2:-9",
+      "kind": "counterexample",
+      "value": [
+        -9
+      ]
+    },
+    "counterexample:sum_top3_unique:4_4": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:sum_top3_unique"
+      ],
+      "key": "counterexample:sum_top3_unique:4_4",
+      "kind": "counterexample",
+      "value": [
+        4,
+        4
+      ]
+    },
+    "counterexample:sum_top3_unique:8_8_-4_6": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:sum_top3_unique"
+      ],
+      "key": "counterexample:sum_top3_unique:8_8_-4_6",
+      "kind": "counterexample",
+      "value": [
+        8,
+        8,
+        -4,
+        6
+      ]
+    },
+    "exhausted:sum_top3_unique": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:sum_top3_unique"
+      ],
+      "key": "exhausted:sum_top3_unique",
+      "kind": "observed",
+      "value": 20000
+    },
+    "library:verified_count": {
+      "confidence": 1.0,
+      "evidence": [
+        "registry:6"
+      ],
+      "key": "library:verified_count",
+      "kind": "observed",
+      "value": 6
+    },
+    "prediction:count_above_2": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:count_above_2",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:sorted_unique": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:sorted_unique",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:sum_even": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:sum_even",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:sum_top3_unique": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:sum_top3_unique",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:top3_desc": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:top3_desc",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "prediction:value_span": {
+      "confidence": 0.5,
+      "evidence": [],
+      "key": "prediction:value_span",
+      "kind": "prediction",
+      "value": 0.5
+    },
+    "skill:count_above_2": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:count_above_2"
+      ],
+      "key": "skill:count_above_2",
+      "kind": "observed",
+      "value": "(len (filter_gt:2 x))"
+    },
+    "skill:sorted_unique": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:sorted_unique"
+      ],
+      "key": "skill:sorted_unique",
+      "kind": "observed",
+      "value": "(sort (unique x))"
+    },
+    "skill:sum_even": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:sum_even"
+      ],
+      "key": "skill:sum_even",
+      "kind": "observed",
+      "value": "(sum (filter_even x))"
+    },
+    "skill:sum_top3_unique": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:sum_top3_unique"
+      ],
+      "key": "skill:sum_top3_unique",
+      "kind": "observed",
+      "value": "(sum (@top3_desc (unique x)))"
+    },
+    "skill:top3_desc": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:top3_desc"
+      ],
+      "key": "skill:top3_desc",
+      "kind": "observed",
+      "value": "(take:3 (reverse (sort x)))"
+    },
+    "skill:value_span": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:value_span"
+      ],
+      "key": "skill:value_span",
+      "kind": "observed",
+      "value": "(sub (max x) (min x))"
+    }
+  },
+  "transitions": {
+    "counts": {
+      "family:aggregate": {
+        "learn:count_above_2:small": [
+          1.0,
+          0.0
+        ],
+        "learn:sum_even:small": [
+          1.0,
+          0.0
+        ],
+        "learn:value_span:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "family:composition": {
+        "learn:sum_top3_unique:large": [
+          1.0,
+          0.0
+        ],
+        "learn:sum_top3_unique:small": [
+          0.0,
+          1.0
+        ]
+      },
+      "family:transform": {
+        "learn:sorted_unique:small": [
+          1.0,
+          0.0
+        ],
+        "learn:top3_desc:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:count_above_2": {
+        "learn:count_above_2:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:sorted_unique": {
+        "learn:sorted_unique:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:sum_even": {
+        "learn:sum_even:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:sum_top3_unique": {
+        "learn:sum_top3_unique:large": [
+          1.0,
+          0.0
+        ],
+        "learn:sum_top3_unique:small": [
+          0.0,
+          1.0
+        ]
+      },
+      "task:top3_desc": {
+        "learn:top3_desc:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:value_span": {
+        "learn:value_span:small": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    "records": [
+      {
+        "action": "learn:top3_desc:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "top3_desc"
+      },
+      {
+        "action": "learn:sum_top3_unique:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": false,
+        "task": "sum_top3_unique"
+      },
+      {
+        "action": "learn:count_above_2:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "count_above_2"
+      },
+      {
+        "action": "learn:sorted_unique:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "sorted_unique"
+      },
+      {
+        "action": "learn:sum_even:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "sum_even"
+      },
+      {
+        "action": "learn:value_span:small",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "value_span"
+      },
+      {
+        "action": "learn:sum_top3_unique:large",
+        "error": 0.5,
+        "predicted": 0.5,
+        "success": true,
+        "task": "sum_top3_unique"
+      }
+    ]
+  }
+}

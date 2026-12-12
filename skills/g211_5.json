@@ -1,0 +1,93 @@
+{
+  "cost": {
+    "max_steps": 17
+  },
+  "counterexamples": [],
+  "depends_on": [],
+  "evidence": {
+    "candidates": 1310,
+    "code_sha": "d17b83ce34fd69bcd3f2409109721d8de8c32c62",
+    "config_digest": "b61d1acae9ab0d0215b4ccbc134c6a1c2eb0ee15df50d70d57c87becfbf24476",
+    "iterations": 1,
+    "learn_status": "converged",
+    "learner_version": "0.23.0",
+    "oracle_queries": 257,
+    "seed": 210
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 210,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "list",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(reverse (take:3 x))",
+  "skill_id": "g211_5",
+  "status": "verified",
+  "task_family": "gen_d2",
+  "task_name": "g211_5",
+  "training_examples": [
+    {
+      "input": [
+        5,
+        -1,
+        8,
+        3,
+        -2,
+        0,
+        -6,
+        1
+      ],
+      "output": [
+        8,
+        -1,
+        5
+      ]
+    },
+    {
+      "input": [
+        -7,
+        -9,
+        4,
+        9,
+        -9
+      ],
+      "output": [
+        4,
+        -9,
+        -7
+      ]
+    },
+    {
+      "input": [
+        9,
+        -9,
+        3,
+        5,
+        3,
+        5
+      ],
+      "output": [
+        3,
+        -9,
+        9
+      ]
+    }
+  ],
+  "version": 1
+}

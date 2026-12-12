@@ -1,0 +1,144 @@
+{
+  "hash": "ef92b30b06e75f1455caad9def42069db2c3a6bddbef60c2d44a10807373b785",
+  "kind": "experiment",
+  "payload": {
+    "actions": [
+      {
+        "candidates": 41,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.8687,
+        "program": "(min x)",
+        "success": true,
+        "task": "g39_4",
+        "tier": "small"
+      },
+      {
+        "candidates": 15361,
+        "learn_status": "converged",
+        "oracle_queries": 306,
+        "predicted": 0.5431,
+        "program": "(@g24_1 (filter_even x))",
+        "success": true,
+        "task": "g39_0",
+        "tier": "small"
+      },
+      {
+        "candidates": 2690,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5499,
+        "program": "(map_mul:0 (filter_odd x))",
+        "success": true,
+        "task": "g39_1",
+        "tier": "small"
+      },
+      {
+        "candidates": 7909,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5564,
+        "program": "(@g14_1 (drop:1 x))",
+        "success": true,
+        "task": "g39_2",
+        "tier": "small"
+      },
+      {
+        "candidates": 7730,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5628,
+        "program": "(@g14_3 (@g33_4 x))",
+        "success": true,
+        "task": "g39_3",
+        "tier": "small"
+      },
+      {
+        "candidates": 491,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.569,
+        "program": "(unique (@g38_1 x))",
+        "success": true,
+        "task": "g39_5",
+        "tier": "small"
+      }
+    ],
+    "calibration": {
+      "brier": 0.23983782243785656,
+      "count": 275,
+      "table": [
+        {
+          "count": 4.0,
+          "high": 0.2,
+          "low": 0.0,
+          "mean_predicted": 0.13920638821671036,
+          "observed_rate": 0.0
+        },
+        {
+          "count": 7.0,
+          "high": 0.4,
+          "low": 0.2,
+          "mean_predicted": 0.2903146012984591,
+          "observed_rate": 0.2857142857142857
+        },
+        {
+          "count": 251.0,
+          "high": 0.6,
+          "low": 0.4,
+          "mean_predicted": 0.5031368437895132,
+          "observed_rate": 0.5976095617529881
+        },
+        {
+          "count": 1.0,
+          "high": 0.8,
+          "low": 0.6,
+          "mean_predicted": 0.7855902777777778,
+          "observed_rate": 1.0
+        },
+        {
+          "count": 12.0,
+          "high": 1.0,
+          "low": 0.8,
+          "mean_predicted": 0.8744507342204315,
+          "observed_rate": 0.8333333333333334
+        }
+      ]
+    },
+    "code_sha": "b83cc2b75dc162e85bfab1f74ea6a071e4f06410",
+    "config_digest": "fd371904ee2dd297f4a7e72c0cc484565d9cc1fd0d253dbdbb78b15fc4a88614",
+    "result_digest": "e4ef1b8cb4c7ef4956e8ec9166f8baa104fe94505cfc6ec72031009a5853dba7",
+    "seed": 38,
+    "skills": [
+      {
+        "digest": "54b0298922b45c7e5914ccec67a37cacc9178f8b42fd9dc356202fb8ed4e652a",
+        "skill_id": "g39_4"
+      },
+      {
+        "digest": "ad106c97e49b9510ac48402175ff5fb9ca1c4000177bef64c0e2684e7b8e7ab1",
+        "skill_id": "g39_0"
+      },
+      {
+        "digest": "1303c05a97157cef767bb3d62b4aa4decd38567687938ace7afd1a8cc99e1ef9",
+        "skill_id": "g39_1"
+      },
+      {
+        "digest": "ec09044154858add2f3a8f9df89fbc6d56c254f7a04345d47327119c19f2a8b6",
+        "skill_id": "g39_2"
+      },
+      {
+        "digest": "1f900f76de52478934d7d64e807a452867df5606a3f02bd549baa5d4516be721",
+        "skill_id": "g39_3"
+      },
+      {
+        "digest": "0bb2c60140ed39696acf39a36acc1004edf0244b6ed6867d4b7f03018ce63d38",
+        "skill_id": "g39_5"
+      }
+    ]
+  },
+  "prev_hash": "ae9f1c2e08f11b19e1a470d2b72a66575c51c590560379c88b08a6d986693125",
+  "recorded_at": "2026-12-12T19:23:04.208548+00:00",
+  "run_id": "49015722301",
+  "schema": "ace-ledger-entry@1",
+  "seq": 39
+}

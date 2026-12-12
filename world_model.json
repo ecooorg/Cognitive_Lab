@@ -2645,6 +2645,53 @@
         5
       ]
     },
+    "counterexample:g57_3:-9_-9": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g57_3"
+      ],
+      "key": "counterexample:g57_3:-9_-9",
+      "kind": "counterexample",
+      "value": [
+        -9,
+        -9
+      ]
+    },
+    "counterexample:g57_4:4": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g57_4"
+      ],
+      "key": "counterexample:g57_4:4",
+      "kind": "counterexample",
+      "value": [
+        4
+      ]
+    },
+    "counterexample:g57_4:9": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g57_4"
+      ],
+      "key": "counterexample:g57_4:9",
+      "kind": "counterexample",
+      "value": [
+        9
+      ]
+    },
+    "counterexample:g57_5:7_5_5": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g57_5"
+      ],
+      "key": "counterexample:g57_5:7_5_5",
+      "kind": "counterexample",
+      "value": [
+        7,
+        5,
+        5
+      ]
+    },
     "counterexample:odds_desc:-9_-1": {
       "confidence": 1.0,
       "evidence": [
@@ -3569,6 +3616,33 @@
       "kind": "observed",
       "value": 20000
     },
+    "exhausted:g57_1": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g57_1"
+      ],
+      "key": "exhausted:g57_1",
+      "kind": "observed",
+      "value": 60000
+    },
+    "exhausted:g57_2": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g57_2"
+      ],
+      "key": "exhausted:g57_2",
+      "kind": "observed",
+      "value": 60000
+    },
+    "exhausted:g57_5": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g57_5"
+      ],
+      "key": "exhausted:g57_5",
+      "kind": "observed",
+      "value": 20000
+    },
     "exhausted:second_largest_distinct": {
       "confidence": 1.0,
       "evidence": [
@@ -3608,11 +3682,11 @@
     "library:verified_count": {
       "confidence": 1.0,
       "evidence": [
-        "registry:241"
+        "registry:245"
       ],
       "key": "library:verified_count",
       "kind": "observed",
-      "value": 241
+      "value": 245
     },
     "prediction:abs_sorted": {
       "confidence": 0.5,
@@ -5650,6 +5724,48 @@
       "key": "prediction:g56_5",
       "kind": "prediction",
       "value": 0.6015
+    },
+    "prediction:g57_0": {
+      "confidence": 0.8671552298467688,
+      "evidence": [],
+      "key": "prediction:g57_0",
+      "kind": "prediction",
+      "value": 0.8672
+    },
+    "prediction:g57_1": {
+      "confidence": 0.18,
+      "evidence": [],
+      "key": "prediction:g57_1",
+      "kind": "prediction",
+      "value": 0.18
+    },
+    "prediction:g57_2": {
+      "confidence": 0.16765676567656765,
+      "evidence": [],
+      "key": "prediction:g57_2",
+      "kind": "prediction",
+      "value": 0.1677
+    },
+    "prediction:g57_3": {
+      "confidence": 0.6048562775622974,
+      "evidence": [],
+      "key": "prediction:g57_3",
+      "kind": "prediction",
+      "value": 0.6049
+    },
+    "prediction:g57_4": {
+      "confidence": 0.6081932773109243,
+      "evidence": [],
+      "key": "prediction:g57_4",
+      "kind": "prediction",
+      "value": 0.6082
+    },
+    "prediction:g57_5": {
+      "confidence": 0.26052188552188554,
+      "evidence": [],
+      "key": "prediction:g57_5",
+      "kind": "prediction",
+      "value": 0.2605
     },
     "prediction:odds_asc": {
       "confidence": 0.5,
@@ -7801,6 +7917,42 @@
       "kind": "observed",
       "value": "(map_abs (@g54_4 x))"
     },
+    "skill:g57_0": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g57_0"
+      ],
+      "key": "skill:g57_0",
+      "kind": "observed",
+      "value": "(last (@g54_4 x))"
+    },
+    "skill:g57_3": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g57_3"
+      ],
+      "key": "skill:g57_3",
+      "kind": "observed",
+      "value": "(filter_odd (@g43_1 x))"
+    },
+    "skill:g57_4": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g57_4"
+      ],
+      "key": "skill:g57_4",
+      "kind": "observed",
+      "value": "(map_mod:3 (filter_gt:2 x))"
+    },
+    "skill:g57_5": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g57_5"
+      ],
+      "key": "skill:g57_5",
+      "kind": "observed",
+      "value": "(reverse (@g15_2 (drop:1 x)))"
+    },
     "skill:odds_asc": {
       "confidence": 1.0,
       "evidence": [
@@ -8612,6 +8764,26 @@
         "learn:g56_4:small": [
           1.0,
           0.0
+        ],
+        "learn:g57_0:small": [
+          1.0,
+          0.0
+        ],
+        "learn:g57_1:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g57_1:small": [
+          0.0,
+          1.0
+        ],
+        "learn:g57_2:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g57_2:small": [
+          0.0,
+          1.0
         ]
       },
       "family:gen_d3": {
@@ -9262,6 +9434,22 @@
         "learn:g56_5:small": [
           1.0,
           0.0
+        ],
+        "learn:g57_3:small": [
+          1.0,
+          0.0
+        ],
+        "learn:g57_4:small": [
+          1.0,
+          0.0
+        ],
+        "learn:g57_5:large": [
+          1.0,
+          0.0
+        ],
+        "learn:g57_5:small": [
+          0.0,
+          1.0
         ]
       },
       "family:gen_d4": {
@@ -11770,6 +11958,54 @@
         "learn:g56_5:small": [
           1.0,
           0.0
+        ]
+      },
+      "task:g57_0": {
+        "learn:g57_0:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g57_1": {
+        "learn:g57_1:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g57_1:small": [
+          0.0,
+          1.0
+        ]
+      },
+      "task:g57_2": {
+        "learn:g57_2:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g57_2:small": [
+          0.0,
+          1.0
+        ]
+      },
+      "task:g57_3": {
+        "learn:g57_3:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g57_4": {
+        "learn:g57_4:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g57_5": {
+        "learn:g57_5:large": [
+          1.0,
+          0.0
+        ],
+        "learn:g57_5:small": [
+          0.0,
+          1.0
         ]
       },
       "task:odds_asc": {
@@ -14804,6 +15040,69 @@
         "predicted": 0.6015194681861349,
         "success": true,
         "task": "g56_5"
+      },
+      {
+        "action": "learn:g57_0:small",
+        "error": 0.13284477015323115,
+        "predicted": 0.8671552298467688,
+        "success": true,
+        "task": "g57_0"
+      },
+      {
+        "action": "learn:g57_1:small",
+        "error": 0.8685594111461619,
+        "predicted": 0.8685594111461619,
+        "success": false,
+        "task": "g57_1"
+      },
+      {
+        "action": "learn:g57_2:small",
+        "error": 0.8595603968099592,
+        "predicted": 0.8595603968099592,
+        "success": false,
+        "task": "g57_2"
+      },
+      {
+        "action": "learn:g57_3:small",
+        "error": 0.39514372243770257,
+        "predicted": 0.6048562775622974,
+        "success": true,
+        "task": "g57_3"
+      },
+      {
+        "action": "learn:g57_4:small",
+        "error": 0.3918067226890757,
+        "predicted": 0.6081932773109243,
+        "success": true,
+        "task": "g57_4"
+      },
+      {
+        "action": "learn:g57_5:small",
+        "error": 0.6114745586708203,
+        "predicted": 0.6114745586708203,
+        "success": false,
+        "task": "g57_5"
+      },
+      {
+        "action": "learn:g57_5:large",
+        "error": 0.7394781144781144,
+        "predicted": 0.26052188552188554,
+        "success": true,
+        "task": "g57_5"
+      },
+      {
+        "action": "learn:g57_1:large",
+        "error": 0.18,
+        "predicted": 0.18,
+        "success": false,
+        "task": "g57_1"
+      },
+      {
+        "action": "learn:g57_2:large",
+        "error": 0.16765676567656765,
+        "predicted": 0.16765676567656765,
+        "success": false,
+        "task": "g57_2"
       }
     ]
   }

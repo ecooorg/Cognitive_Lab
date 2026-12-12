@@ -1,0 +1,105 @@
+{
+  "cost": {
+    "max_steps": 26
+  },
+  "counterexamples": [
+    {
+      "expected": [],
+      "input": [
+        -5,
+        -8
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [
+        10,
+        18
+      ],
+      "input": [
+        5,
+        9
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [],
+  "evidence": {
+    "candidates": 5912,
+    "code_sha": "9555a9394435c30ee06c6be2dc5c4487749b9121",
+    "config_digest": "501bf5fa98416db124b4611d78a6c39d88ab94bc43d2f56728b2bb8af37484f9",
+    "iterations": 3,
+    "learn_status": "converged",
+    "learner_version": "0.24.0",
+    "oracle_queries": 287,
+    "seed": 228
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 228,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "list",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(filter_gt:0 (map_mul:2 x))",
+  "skill_id": "g229_5",
+  "status": "verified",
+  "task_family": "gen_d2",
+  "task_name": "g229_5",
+  "training_examples": [
+    {
+      "input": [],
+      "output": []
+    },
+    {
+      "input": [
+        -9
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        7,
+        3,
+        -5
+      ],
+      "output": [
+        14,
+        6
+      ]
+    },
+    {
+      "input": [
+        -5,
+        -8
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        5,
+        9
+      ],
+      "output": [
+        10,
+        18
+      ]
+    }
+  ],
+  "version": 1
+}

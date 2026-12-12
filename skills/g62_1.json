@@ -1,0 +1,109 @@
+{
+  "cost": {
+    "max_steps": 50
+  },
+  "counterexamples": [
+    {
+      "expected": 0,
+      "input": [
+        8
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": 9,
+      "input": [
+        -9
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [
+    "g22_1"
+  ],
+  "evidence": {
+    "candidates": 11957,
+    "code_sha": "b83cc2b75dc162e85bfab1f74ea6a071e4f06410",
+    "config_digest": "b64a9da649d5fd1f8b4641772860a470cda310467133595c5b6d6bcb1ea49775",
+    "iterations": 3,
+    "learn_status": "converged",
+    "learner_version": "0.22.0",
+    "oracle_queries": 276,
+    "seed": 61
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 61,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "int",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(max (@g22_1 x))",
+  "skill_id": "g62_1",
+  "status": "verified",
+  "task_family": "gen_d4",
+  "task_name": "g62_1",
+  "training_examples": [
+    {
+      "input": [
+        -4,
+        0,
+        -9,
+        1,
+        6,
+        4,
+        7
+      ],
+      "output": 9
+    },
+    {
+      "input": [
+        5,
+        -3,
+        -6,
+        -4,
+        9,
+        -3,
+        -8
+      ],
+      "output": 8
+    },
+    {
+      "input": [
+        1,
+        2,
+        -4,
+        -6
+      ],
+      "output": 6
+    },
+    {
+      "input": [
+        8
+      ],
+      "output": 0
+    },
+    {
+      "input": [
+        -9
+      ],
+      "output": 9
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,116 @@
+{
+  "hash": "28471b14daa9470d79be713ba11c105c3f9f37fe095df9a781589e8a876df8ce",
+  "kind": "experiment",
+  "payload": {
+    "actions": [
+      {
+        "candidates": 1689,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5,
+        "program": "(@span_of_negatives (map_mul:-1 x))",
+        "success": true,
+        "task": "span_of_positives",
+        "tier": "small"
+      },
+      {
+        "candidates": 2176,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5,
+        "program": "(@sum_positives (unique x))",
+        "success": true,
+        "task": "sum_distinct_positives",
+        "tier": "small"
+      },
+      {
+        "candidates": 1732,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5,
+        "program": "(@count_distinct (filter_lt:0 x))",
+        "success": true,
+        "task": "count_distinct_negatives",
+        "tier": "small"
+      },
+      {
+        "candidates": 1349,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5,
+        "program": "(sum (map_mod:2 x))",
+        "success": true,
+        "task": "count_odd",
+        "tier": "small"
+      },
+      {
+        "candidates": 82,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5,
+        "program": "(sort (filter_even x))",
+        "success": true,
+        "task": "evens_asc",
+        "tier": "small"
+      },
+      {
+        "candidates": 1495,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5,
+        "program": "(sum (filter_odd x))",
+        "success": true,
+        "task": "sum_of_odds",
+        "tier": "small"
+      }
+    ],
+    "calibration": {
+      "brier": 0.25,
+      "count": 27,
+      "table": [
+        {
+          "count": 27.0,
+          "high": 0.6,
+          "low": 0.4,
+          "mean_predicted": 0.5,
+          "observed_rate": 0.8148148148148148
+        }
+      ]
+    },
+    "code_sha": "0b0adfa3f7ac0ecc17c930002024b054053d84ba",
+    "config_digest": "6a04945f1ed61a01942bc228d9f77707744d7ebdbf3189679f3a2fae8b80cf6f",
+    "result_digest": "df832c2569387d35250c68031af463e97938e55f1defea587e7b8cdab196379f",
+    "seed": 4,
+    "skills": [
+      {
+        "digest": "14a7345895a45403072225a0c9883bc9365f57627371c0b1a653353cfc428049",
+        "skill_id": "span_of_positives"
+      },
+      {
+        "digest": "689b1da99c806311cc16d4a67f816643385e833d045b4c6101ec47eb683779fe",
+        "skill_id": "sum_distinct_positives"
+      },
+      {
+        "digest": "a25c662476977eb25356aafd313039166ed317088de551bc93257d2901b22573",
+        "skill_id": "count_distinct_negatives"
+      },
+      {
+        "digest": "22687b970ce9abf352a777b41c986d9ebdda7a493104aa3f61999b3690b98dad",
+        "skill_id": "count_odd"
+      },
+      {
+        "digest": "77e9f16d2312da6c0f4f78b48f07e662f18069406a037aefe35f1842d0e71497",
+        "skill_id": "evens_asc"
+      },
+      {
+        "digest": "19659dfbb47963cd271d94a88ede35c5cea02efe6ddd7b3cc1605760eb3b61f0",
+        "skill_id": "sum_of_odds"
+      }
+    ]
+  },
+  "prev_hash": "5ebf943fe051f2fc7532125ea23167c2c3505fcc51820a719149110df64d904b",
+  "recorded_at": "2026-12-12T13:21:38.512164+00:00",
+  "run_id": "48979185670",
+  "schema": "ace-ledger-entry@1",
+  "seq": 5
+}

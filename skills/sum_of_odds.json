@@ -1,0 +1,84 @@
+{
+  "cost": {
+    "max_steps": 25
+  },
+  "counterexamples": [],
+  "depends_on": [],
+  "evidence": {
+    "candidates": 1495,
+    "code_sha": "0b0adfa3f7ac0ecc17c930002024b054053d84ba",
+    "config_digest": "6a04945f1ed61a01942bc228d9f77707744d7ebdbf3189679f3a2fae8b80cf6f",
+    "iterations": 1,
+    "learn_status": "converged",
+    "learner_version": "0.9.0",
+    "oracle_queries": 257,
+    "seed": 4
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 4,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "int",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(sum (filter_odd x))",
+  "skill_id": "sum_of_odds",
+  "status": "verified",
+  "task_family": "fresh2",
+  "task_name": "sum_of_odds",
+  "training_examples": [
+    {
+      "input": [
+        0,
+        -9,
+        -8,
+        4,
+        4,
+        -4,
+        1,
+        8
+      ],
+      "output": -8
+    },
+    {
+      "input": [
+        -8,
+        2,
+        -9
+      ],
+      "output": -9
+    },
+    {
+      "input": [
+        8,
+        5,
+        -9,
+        5,
+        -1,
+        5,
+        -9,
+        9,
+        -2,
+        7,
+        1
+      ],
+      "output": 13
+    }
+  ],
+  "version": 1
+}

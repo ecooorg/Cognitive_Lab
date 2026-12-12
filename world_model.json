@@ -4098,6 +4098,64 @@
         3
       ]
     },
+    "counterexample:g79_0:-3": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g79_0"
+      ],
+      "key": "counterexample:g79_0:-3",
+      "kind": "counterexample",
+      "value": [
+        -3
+      ]
+    },
+    "counterexample:g79_0:5": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g79_0"
+      ],
+      "key": "counterexample:g79_0:5",
+      "kind": "counterexample",
+      "value": [
+        5
+      ]
+    },
+    "counterexample:g79_0:5_-3": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g79_0"
+      ],
+      "key": "counterexample:g79_0:5_-3",
+      "kind": "counterexample",
+      "value": [
+        5,
+        -3
+      ]
+    },
+    "counterexample:g79_1:9": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g79_1"
+      ],
+      "key": "counterexample:g79_1:9",
+      "kind": "counterexample",
+      "value": [
+        9
+      ]
+    },
+    "counterexample:g79_5:6_-7_8": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g79_5"
+      ],
+      "key": "counterexample:g79_5:6_-7_8",
+      "kind": "counterexample",
+      "value": [
+        6,
+        -7,
+        8
+      ]
+    },
     "counterexample:odds_desc:-9_-1": {
       "confidence": 1.0,
       "evidence": [
@@ -5535,6 +5593,24 @@
       "kind": "observed",
       "value": 60000
     },
+    "exhausted:g79_0": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g79_0"
+      ],
+      "key": "exhausted:g79_0",
+      "kind": "observed",
+      "value": 20000
+    },
+    "exhausted:g79_4": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g79_4"
+      ],
+      "key": "exhausted:g79_4",
+      "kind": "observed",
+      "value": 60000
+    },
     "exhausted:second_largest_distinct": {
       "confidence": 1.0,
       "evidence": [
@@ -5574,11 +5650,11 @@
     "library:verified_count": {
       "confidence": 1.0,
       "evidence": [
-        "registry:337"
+        "registry:342"
       ],
       "key": "library:verified_count",
       "kind": "observed",
-      "value": 337
+      "value": 342
     },
     "prediction:abs_sorted": {
       "confidence": 0.5,
@@ -8540,6 +8616,48 @@
       "key": "prediction:g78_5",
       "kind": "prediction",
       "value": 0.3236
+    },
+    "prediction:g79_0": {
+      "confidence": 0.31934731934731936,
+      "evidence": [],
+      "key": "prediction:g79_0",
+      "kind": "prediction",
+      "value": 0.3193
+    },
+    "prediction:g79_1": {
+      "confidence": 0.5876619488947961,
+      "evidence": [],
+      "key": "prediction:g79_1",
+      "kind": "prediction",
+      "value": 0.5877
+    },
+    "prediction:g79_2": {
+      "confidence": 0.5898752228163994,
+      "evidence": [],
+      "key": "prediction:g79_2",
+      "kind": "prediction",
+      "value": 0.5899
+    },
+    "prediction:g79_3": {
+      "confidence": 0.5920649148464405,
+      "evidence": [],
+      "key": "prediction:g79_3",
+      "kind": "prediction",
+      "value": 0.5921
+    },
+    "prediction:g79_4": {
+      "confidence": 0.30874958095876637,
+      "evidence": [],
+      "key": "prediction:g79_4",
+      "kind": "prediction",
+      "value": 0.3087
+    },
+    "prediction:g79_5": {
+      "confidence": 0.594231399541134,
+      "evidence": [],
+      "key": "prediction:g79_5",
+      "kind": "prediction",
+      "value": 0.5942
     },
     "prediction:odds_asc": {
       "confidence": 0.5,
@@ -11555,6 +11673,51 @@
       "kind": "observed",
       "value": "(sort (take:3 x))"
     },
+    "skill:g79_0": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g79_0"
+      ],
+      "key": "skill:g79_0",
+      "kind": "observed",
+      "value": "(@g13_1 (drop:1 x))"
+    },
+    "skill:g79_1": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g79_1"
+      ],
+      "key": "skill:g79_1",
+      "kind": "observed",
+      "value": "(take:2 (@g42_2 x))"
+    },
+    "skill:g79_2": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g79_2"
+      ],
+      "key": "skill:g79_2",
+      "kind": "observed",
+      "value": "(reverse (@g53_4 x))"
+    },
+    "skill:g79_3": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g79_3"
+      ],
+      "key": "skill:g79_3",
+      "kind": "observed",
+      "value": "(filter_odd (@g42_2 x))"
+    },
+    "skill:g79_5": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g79_5"
+      ],
+      "key": "skill:g79_5",
+      "kind": "observed",
+      "value": "(@g12_2 (filter_even x))"
+    },
     "skill:odds_asc": {
       "confidence": 1.0,
       "evidence": [
@@ -13556,6 +13719,30 @@
         "learn:g78_5:small": [
           0.0,
           1.0
+        ],
+        "learn:g79_0:large": [
+          1.0,
+          0.0
+        ],
+        "learn:g79_0:small": [
+          0.0,
+          1.0
+        ],
+        "learn:g79_1:small": [
+          1.0,
+          0.0
+        ],
+        "learn:g79_2:small": [
+          1.0,
+          0.0
+        ],
+        "learn:g79_3:small": [
+          1.0,
+          0.0
+        ],
+        "learn:g79_5:small": [
+          1.0,
+          0.0
         ]
       },
       "family:gen_d4": {
@@ -14118,6 +14305,14 @@
         "learn:g78_3:small": [
           1.0,
           0.0
+        ],
+        "learn:g79_4:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g79_4:small": [
+          0.0,
+          1.0
         ]
       },
       "family:heldout": {
@@ -17300,6 +17495,50 @@
         "learn:g78_5:small": [
           0.0,
           1.0
+        ]
+      },
+      "task:g79_0": {
+        "learn:g79_0:large": [
+          1.0,
+          0.0
+        ],
+        "learn:g79_0:small": [
+          0.0,
+          1.0
+        ]
+      },
+      "task:g79_1": {
+        "learn:g79_1:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g79_2": {
+        "learn:g79_2:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g79_3": {
+        "learn:g79_3:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g79_4": {
+        "learn:g79_4:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g79_4:small": [
+          0.0,
+          1.0
+        ]
+      },
+      "task:g79_5": {
+        "learn:g79_5:small": [
+          1.0,
+          0.0
         ]
       },
       "task:odds_asc": {
@@ -21657,6 +21896,62 @@
         "predicted": 0.3235993208828523,
         "success": false,
         "task": "g78_5"
+      },
+      {
+        "action": "learn:g79_0:small",
+        "error": 0.590854247104247,
+        "predicted": 0.590854247104247,
+        "success": false,
+        "task": "g79_0"
+      },
+      {
+        "action": "learn:g79_1:small",
+        "error": 0.41233805110520394,
+        "predicted": 0.5876619488947961,
+        "success": true,
+        "task": "g79_1"
+      },
+      {
+        "action": "learn:g79_2:small",
+        "error": 0.41012477718360063,
+        "predicted": 0.5898752228163994,
+        "success": true,
+        "task": "g79_2"
+      },
+      {
+        "action": "learn:g79_3:small",
+        "error": 0.4079350851535595,
+        "predicted": 0.5920649148464405,
+        "success": true,
+        "task": "g79_3"
+      },
+      {
+        "action": "learn:g79_5:small",
+        "error": 0.405768600458866,
+        "predicted": 0.594231399541134,
+        "success": true,
+        "task": "g79_5"
+      },
+      {
+        "action": "learn:g79_4:small",
+        "error": 0.35989952043845624,
+        "predicted": 0.35989952043845624,
+        "success": false,
+        "task": "g79_4"
+      },
+      {
+        "action": "learn:g79_0:large",
+        "error": 0.6806526806526807,
+        "predicted": 0.31934731934731936,
+        "success": true,
+        "task": "g79_0"
+      },
+      {
+        "action": "learn:g79_4:large",
+        "error": 0.30874958095876637,
+        "predicted": 0.30874958095876637,
+        "success": false,
+        "task": "g79_4"
       }
     ]
   }

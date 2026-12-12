@@ -1,0 +1,89 @@
+{
+  "cost": {
+    "max_steps": 116
+  },
+  "counterexamples": [
+    {
+      "expected": -2,
+      "input": [
+        3,
+        -4
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [
+    "g11_2",
+    "top3_mod3_desc"
+  ],
+  "evidence": {
+    "candidates": 5770,
+    "code_sha": "b83cc2b75dc162e85bfab1f74ea6a071e4f06410",
+    "config_digest": "a9d19ba7d06689878df75a097cad7664d135aa34895c7246c7fe3d45260527b5",
+    "iterations": 2,
+    "learn_status": "converged",
+    "learner_version": "0.22.0",
+    "oracle_queries": 289,
+    "seed": 41
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 41,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "int",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(@g11_2 (@top3_mod3_desc x))",
+  "skill_id": "g42_1",
+  "status": "verified",
+  "task_family": "gen_d4",
+  "task_name": "g42_1",
+  "training_examples": [
+    {
+      "input": [
+        7,
+        -8,
+        3,
+        -8
+      ],
+      "output": -1
+    },
+    {
+      "input": [
+        -2,
+        6,
+        1
+      ],
+      "output": -1
+    },
+    {
+      "input": [
+        -1
+      ],
+      "output": -2
+    },
+    {
+      "input": [
+        3,
+        -4
+      ],
+      "output": -2
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,116 @@
+{
+  "cost": {
+    "max_steps": 43
+  },
+  "counterexamples": [
+    {
+      "expected": 4,
+      "input": [
+        -4
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": 2,
+      "input": [
+        -2,
+        6,
+        -9,
+        0
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [
+    "g16_1"
+  ],
+  "evidence": {
+    "candidates": 16919,
+    "code_sha": "d17b83ce34fd69bcd3f2409109721d8de8c32c62",
+    "config_digest": "4a3f247290317c53b088823f72f2c39059b24531854b0f2feec4af4e4da26851",
+    "iterations": 3,
+    "learn_status": "converged",
+    "learner_version": "0.23.0",
+    "oracle_queries": 286,
+    "seed": 189
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 189,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "int",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(min (@g16_1 x))",
+  "skill_id": "g190_3",
+  "status": "verified",
+  "task_family": "gen_d4",
+  "task_name": "g190_3",
+  "training_examples": [
+    {
+      "input": [
+        4,
+        6,
+        -2,
+        2,
+        -2,
+        6,
+        -8,
+        -7,
+        -2
+      ],
+      "output": 2
+    },
+    {
+      "input": [
+        8,
+        9,
+        -9,
+        -9
+      ],
+      "output": 8
+    },
+    {
+      "input": [
+        0,
+        2,
+        1,
+        0,
+        5,
+        -8
+      ],
+      "output": 0
+    },
+    {
+      "input": [
+        -4
+      ],
+      "output": 4
+    },
+    {
+      "input": [
+        -2,
+        6,
+        -9,
+        0
+      ],
+      "output": 2
+    }
+  ],
+  "version": 1
+}

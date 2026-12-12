@@ -1,0 +1,144 @@
+{
+  "hash": "08ee740a22f329c6f8fbda2a378c8f7d388d7c48d6f9f68ea0de4ccae0ee7fcf",
+  "kind": "experiment",
+  "payload": {
+    "actions": [
+      {
+        "candidates": 400,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.8595,
+        "program": "(reverse (map_abs x))",
+        "success": true,
+        "task": "g52_0",
+        "tier": "small"
+      },
+      {
+        "candidates": 390,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.8612,
+        "program": "(reverse (filter_odd x))",
+        "success": true,
+        "task": "g52_1",
+        "tier": "small"
+      },
+      {
+        "candidates": 379,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.8628,
+        "program": "(unique (map_mod:3 x))",
+        "success": true,
+        "task": "g52_4",
+        "tier": "small"
+      },
+      {
+        "candidates": 4344,
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.5524,
+        "program": "(sum (@g42_5 x))",
+        "success": true,
+        "task": "g52_2",
+        "tier": "small"
+      },
+      {
+        "candidates": 1670,
+        "learn_status": "converged",
+        "oracle_queries": 318,
+        "predicted": 0.5567,
+        "program": "(take:2 (filter_gt:2 x))",
+        "success": true,
+        "task": "g52_3",
+        "tier": "small"
+      },
+      {
+        "candidates": 4944,
+        "learn_status": "converged",
+        "oracle_queries": 267,
+        "predicted": 0.561,
+        "program": "(max (map_mod:3 x))",
+        "success": true,
+        "task": "g52_5",
+        "tier": "small"
+      }
+    ],
+    "calibration": {
+      "brier": 0.2312217277937976,
+      "count": 384,
+      "table": [
+        {
+          "count": 18.0,
+          "high": 0.2,
+          "low": 0.0,
+          "mean_predicted": 0.13656845708102952,
+          "observed_rate": 0.3333333333333333
+        },
+        {
+          "count": 24.0,
+          "high": 0.4,
+          "low": 0.2,
+          "mean_predicted": 0.26556162448214043,
+          "observed_rate": 0.20833333333333334
+        },
+        {
+          "count": 301.0,
+          "high": 0.6,
+          "low": 0.4,
+          "mean_predicted": 0.505761382750522,
+          "observed_rate": 0.574750830564784
+        },
+        {
+          "count": 1.0,
+          "high": 0.8,
+          "low": 0.6,
+          "mean_predicted": 0.7855902777777778,
+          "observed_rate": 1.0
+        },
+        {
+          "count": 40.0,
+          "high": 1.0,
+          "low": 0.8,
+          "mean_predicted": 0.8721440769800118,
+          "observed_rate": 0.85
+        }
+      ]
+    },
+    "code_sha": "b83cc2b75dc162e85bfab1f74ea6a071e4f06410",
+    "config_digest": "36e8217db5443efdaf50ec667270dcc63eae7e72218746393053481c3c01c6b0",
+    "result_digest": "30b1d96a860316ac9c3aee36a9f252d85933edb119bf14c7112e016d21bc51d8",
+    "seed": 51,
+    "skills": [
+      {
+        "digest": "76d28ba5a436f6d2a1cdfb2e1bc50cc2cce6765af7c35346512401e304d4314f",
+        "skill_id": "g52_0"
+      },
+      {
+        "digest": "250b9854d0ddea50bb0497408b55c1c3b53c5fe4c04d2674bb60853901605ce0",
+        "skill_id": "g52_1"
+      },
+      {
+        "digest": "4f69168b013990e8046eb307ef4af6561fb8bcd626af705a78173e4fd4852d79",
+        "skill_id": "g52_4"
+      },
+      {
+        "digest": "d5c361c29628a71c8e23634ecce796e57f99b76679780f67261432e748c9b6f4",
+        "skill_id": "g52_2"
+      },
+      {
+        "digest": "9cc2706c00789e3cb85569bd85ed06c2530cfc6f5ba4e44a1869f290cf5686d2",
+        "skill_id": "g52_3"
+      },
+      {
+        "digest": "939cd9b7d862efaa2989831a1fe22fc922a8cfb17e670ccad7ef20d3bb5d9cfe",
+        "skill_id": "g52_5"
+      }
+    ]
+  },
+  "prev_hash": "d8397deb918f0645c020e6fe4ade1d36443bea219beb9ba94a1e365d875b631c",
+  "recorded_at": "2026-12-12T19:35:11.819522+00:00",
+  "run_id": "49016946598",
+  "schema": "ace-ledger-entry@1",
+  "seq": 52
+}

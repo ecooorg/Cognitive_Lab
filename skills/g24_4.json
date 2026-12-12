@@ -1,0 +1,120 @@
+{
+  "cost": {
+    "max_steps": 50
+  },
+  "counterexamples": [
+    {
+      "expected": -5,
+      "input": [
+        -9,
+        -6
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": 0,
+      "input": [],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": 0,
+      "input": [
+        -3,
+        -1
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [
+    "g22_5"
+  ],
+  "evidence": {
+    "candidates": 19236,
+    "code_sha": "2027b079b96a5f4415e0e641f4d95a1a4d28f365",
+    "config_digest": "0797c5d1ac77442fb1d59a34aaf792537d7d02e7d972596c6f2ad5a4c6955510",
+    "iterations": 4,
+    "learn_status": "converged",
+    "learner_version": "0.20.0",
+    "oracle_queries": 306,
+    "seed": 23
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 23,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "int",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(@g22_5 (map_add:1 x))",
+  "skill_id": "g24_4",
+  "status": "verified",
+  "task_family": "gen_d3",
+  "task_name": "g24_4",
+  "training_examples": [
+    {
+      "input": [
+        5,
+        -5,
+        8,
+        -9,
+        6,
+        -9,
+        3
+      ],
+      "output": -8
+    },
+    {
+      "input": [
+        -1,
+        8
+      ],
+      "output": 0
+    },
+    {
+      "input": [
+        2,
+        -3,
+        -5,
+        -1,
+        -8,
+        0,
+        8
+      ],
+      "output": -7
+    },
+    {
+      "input": [
+        -9,
+        -6
+      ],
+      "output": -5
+    },
+    {
+      "input": [],
+      "output": 0
+    },
+    {
+      "input": [
+        -3,
+        -1
+      ],
+      "output": 0
+    }
+  ],
+  "version": 1
+}

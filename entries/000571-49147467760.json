@@ -1,0 +1,183 @@
+{
+  "hash": "704d7035f8ae00c225bc5929b8e4206e27d5c333450be7c3cb55694c5c49eb21",
+  "kind": "experiment",
+  "payload": {
+    "actions": [
+      {
+        "candidates": 20000,
+        "family": "gen_d3",
+        "learn_status": "budget",
+        "oracle_queries": 3,
+        "predicted": 0.4735,
+        "program": null,
+        "success": false,
+        "task": "g571_0",
+        "tier": "small"
+      },
+      {
+        "candidates": 20000,
+        "family": "gen_d3",
+        "learn_status": "budget",
+        "oracle_queries": 3,
+        "predicted": 0.4733,
+        "program": null,
+        "success": false,
+        "task": "g571_1",
+        "tier": "small"
+      },
+      {
+        "candidates": 19606,
+        "family": "gen_d3",
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.473,
+        "program": "(filter_even (@g125_1 x))",
+        "success": true,
+        "task": "g571_2",
+        "tier": "small"
+      },
+      {
+        "candidates": 6079,
+        "family": "gen_d3",
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.4733,
+        "program": "(take:2 (@g143_2 x))",
+        "success": true,
+        "task": "g571_3",
+        "tier": "small"
+      },
+      {
+        "candidates": 20000,
+        "family": "gen_d4",
+        "learn_status": "budget",
+        "oracle_queries": 3,
+        "predicted": 0.0994,
+        "program": null,
+        "success": false,
+        "task": "g571_4",
+        "tier": "small"
+      },
+      {
+        "candidates": 20000,
+        "family": "gen_d4",
+        "learn_status": "budget",
+        "oracle_queries": 41,
+        "predicted": 0.0993,
+        "program": null,
+        "success": false,
+        "task": "g571_5",
+        "tier": "small"
+      },
+      {
+        "candidates": 60000,
+        "family": "gen_d3",
+        "learn_status": "budget",
+        "oracle_queries": 3,
+        "predicted": 0.3881,
+        "program": null,
+        "success": false,
+        "task": "g571_0",
+        "tier": "large"
+      },
+      {
+        "candidates": 60000,
+        "family": "gen_d3",
+        "learn_status": "budget",
+        "oracle_queries": 3,
+        "predicted": 0.3877,
+        "program": null,
+        "success": false,
+        "task": "g571_1",
+        "tier": "large"
+      },
+      {
+        "candidates": 29621,
+        "family": "gen_d4",
+        "learn_status": "converged",
+        "oracle_queries": 257,
+        "predicted": 0.2836,
+        "program": "(sum (@g530_2 x))",
+        "success": true,
+        "task": "g571_4",
+        "tier": "large"
+      },
+      {
+        "candidates": 60000,
+        "family": "gen_d4",
+        "learn_status": "budget",
+        "oracle_queries": 49,
+        "predicted": 0.2843,
+        "program": null,
+        "success": false,
+        "task": "g571_5",
+        "tier": "large"
+      }
+    ],
+    "calibration": {
+      "brier": 0.20253079138701052,
+      "count": 5518,
+      "table": [
+        {
+          "count": 692.0,
+          "high": 0.2,
+          "low": 0.0,
+          "mean_predicted": 0.14078950067511656,
+          "observed_rate": 0.033236994219653176
+        },
+        {
+          "count": 2486.0,
+          "high": 0.4,
+          "low": 0.2,
+          "mean_predicted": 0.31055146840895576,
+          "observed_rate": 0.3028962188254224
+        },
+        {
+          "count": 1984.0,
+          "high": 0.6,
+          "low": 0.4,
+          "mean_predicted": 0.5289383956200765,
+          "observed_rate": 0.4838709677419355
+        },
+        {
+          "count": 181.0,
+          "high": 0.8,
+          "low": 0.6,
+          "mean_predicted": 0.738797973792901,
+          "observed_rate": 0.585635359116022
+        },
+        {
+          "count": 175.0,
+          "high": 1.0,
+          "low": 0.8,
+          "mean_predicted": 0.8474141988131868,
+          "observed_rate": 0.7771428571428571
+        }
+      ]
+    },
+    "code_sha": "3054c3f06f6e8c12279bfe0967e0002baf537d61",
+    "config_digest": "39b85901689c22a6d448a116e8230325872031f1854ea0ef0c453a79c849ceba",
+    "result_digest": "0668dbd72461e09300313e63968abb5d796574cfbda25f879641e71db92e17c5",
+    "seed": 570,
+    "skills": [
+      {
+        "digest": "3897c5c704141ccf3d4b8b61ed1838acf802e97bf7856e6df0c89304d6a38f24",
+        "skill_id": "g571_2"
+      },
+      {
+        "digest": "4855a34c1e48889f42a870228e04d382c5f6282f4978c9362d818447f33cfae8",
+        "skill_id": "g571_3"
+      },
+      {
+        "digest": "ed727e60c42236a84500ad833c10256402ea185e27a67adba1fe630aa4dfa524",
+        "skill_id": "g571_4"
+      }
+    ],
+    "world_model_digest": "2143db2cf1dc894e2447929713e38331e8587d3a5e2dc91165f60aa1fd1f88da"
+  },
+  "prev_hash": "097ef83a9653b8b282f39fcc670da7f40afc1a90b0b6cd383d78a74cb7809715",
+  "recorded_at": "2026-12-13T18:35:29.944103+00:00",
+  "run_id": "49147467760",
+  "schema": "ace-ledger-entry@1",
+  "seq": 571
+}

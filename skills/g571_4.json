@@ -1,0 +1,77 @@
+{
+  "cost": {
+    "max_steps": 58
+  },
+  "counterexamples": [],
+  "depends_on": [
+    "g530_2"
+  ],
+  "evidence": {
+    "candidates": 29621,
+    "code_sha": "3054c3f06f6e8c12279bfe0967e0002baf537d61",
+    "config_digest": "39b85901689c22a6d448a116e8230325872031f1854ea0ef0c453a79c849ceba",
+    "iterations": 1,
+    "learn_status": "converged",
+    "learner_version": "0.33.5",
+    "oracle_queries": 257,
+    "seed": 570
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 570,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "int",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(sum (@g530_2 x))",
+  "skill_id": "g571_4",
+  "status": "verified",
+  "task_family": "gen_d4",
+  "task_name": "g571_4",
+  "training_examples": [
+    {
+      "input": [
+        -8,
+        -7,
+        -9,
+        5,
+        6,
+        8
+      ],
+      "output": 0
+    },
+    {
+      "input": [
+        8,
+        5,
+        8,
+        -9
+      ],
+      "output": -13
+    },
+    {
+      "input": [
+        7,
+        8,
+        -3
+      ],
+      "output": -15
+    }
+  ],
+  "version": 1
+}

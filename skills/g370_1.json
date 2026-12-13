@@ -1,0 +1,99 @@
+{
+  "cost": {
+    "max_steps": 52
+  },
+  "counterexamples": [],
+  "depends_on": [
+    "g111_0"
+  ],
+  "evidence": {
+    "candidates": 7193,
+    "code_sha": "b4034772bc1c7f13aa240b8a05d0a633ffbf5648",
+    "config_digest": "f336cc473e0e6e2f3af022b4011d651f2d94aa7aa920ccff0e996670b354b129",
+    "iterations": 1,
+    "learn_status": "converged",
+    "learner_version": "0.32.1",
+    "oracle_queries": 257,
+    "seed": 369
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 369,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "list",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(drop:1 (@g111_0 x))",
+  "skill_id": "g370_1",
+  "status": "verified",
+  "task_family": "gen_d3",
+  "task_name": "g370_1",
+  "training_examples": [
+    {
+      "input": [
+        2,
+        -9,
+        -8,
+        4,
+        1,
+        1,
+        -1,
+        9,
+        -7,
+        -8
+      ],
+      "output": [
+        0,
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "input": [
+        3,
+        4,
+        -8,
+        -2,
+        -4,
+        9,
+        1
+      ],
+      "output": [
+        2,
+        0
+      ]
+    },
+    {
+      "input": [
+        7,
+        2,
+        4,
+        0,
+        -5,
+        -2,
+        6
+      ],
+      "output": [
+        0,
+        0
+      ]
+    }
+  ],
+  "version": 1
+}

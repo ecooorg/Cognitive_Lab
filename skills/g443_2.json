@@ -1,0 +1,127 @@
+{
+  "cost": {
+    "max_steps": 51
+  },
+  "counterexamples": [
+    {
+      "expected": [
+        9
+      ],
+      "input": [
+        -3,
+        9
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [
+        9,
+        9
+      ],
+      "input": [
+        9,
+        -9,
+        -9
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [
+    "g80_3"
+  ],
+  "evidence": {
+    "candidates": 38269,
+    "code_sha": "5697fe576d55e685b2b4d9b46b178dbed1060794",
+    "config_digest": "4c6a05e359bd639df3371ad4764e1cdd0d3355f17c6a41c370bfd84d6732c22d",
+    "iterations": 3,
+    "learn_status": "converged",
+    "learner_version": "0.33.4",
+    "oracle_queries": 293,
+    "seed": 442
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 442,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "list",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(filter_odd (@g80_3 x))",
+  "skill_id": "g443_2",
+  "status": "verified",
+  "task_family": "gen_d3",
+  "task_name": "g443_2",
+  "training_examples": [
+    {
+      "input": [
+        -4,
+        -2,
+        -4,
+        -4,
+        -1,
+        5,
+        -4
+      ],
+      "output": [
+        1,
+        5
+      ]
+    },
+    {
+      "input": [
+        -7
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        9,
+        -8,
+        -9,
+        -7,
+        -4,
+        0
+      ],
+      "output": [
+        9,
+        7
+      ]
+    },
+    {
+      "input": [
+        -3,
+        9
+      ],
+      "output": [
+        9
+      ]
+    },
+    {
+      "input": [
+        9,
+        -9,
+        -9
+      ],
+      "output": [
+        9,
+        9
+      ]
+    }
+  ],
+  "version": 1
+}

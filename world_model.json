@@ -14928,6 +14928,42 @@
         2
       ]
     },
+    "counterexample:g269_0:0": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g269_0"
+      ],
+      "key": "counterexample:g269_0:0",
+      "kind": "counterexample",
+      "value": [
+        0
+      ]
+    },
+    "counterexample:g269_1:-5_-2_-4": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g269_1"
+      ],
+      "key": "counterexample:g269_1:-5_-2_-4",
+      "kind": "counterexample",
+      "value": [
+        -5,
+        -2,
+        -4
+      ]
+    },
+    "counterexample:g269_3:6_7": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g269_3"
+      ],
+      "key": "counterexample:g269_3:6_7",
+      "kind": "counterexample",
+      "value": [
+        6,
+        7
+      ]
+    },
     "counterexample:g26_0:2": {
       "confidence": 1.0,
       "evidence": [
@@ -24961,6 +24997,24 @@
       "kind": "observed",
       "value": 20000
     },
+    "exhausted:g269_2": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g269_2"
+      ],
+      "key": "exhausted:g269_2",
+      "kind": "observed",
+      "value": 60000
+    },
+    "exhausted:g269_5": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g269_5"
+      ],
+      "key": "exhausted:g269_5",
+      "kind": "observed",
+      "value": 60000
+    },
     "exhausted:g26_3": {
       "confidence": 1.0,
       "evidence": [
@@ -26602,11 +26656,11 @@
     "library:verified_count": {
       "confidence": 1.0,
       "evidence": [
-        "registry:1046"
+        "registry:1050"
       ],
       "key": "library:verified_count",
       "kind": "observed",
-      "value": 1046
+      "value": 1050
     },
     "prediction:abs_sorted": {
       "confidence": 0.5,
@@ -34440,6 +34494,48 @@
       "key": "prediction:g268_5",
       "kind": "prediction",
       "value": 0.292
+    },
+    "prediction:g269_0": {
+      "confidence": 0.7618928879346779,
+      "evidence": [],
+      "key": "prediction:g269_0",
+      "kind": "prediction",
+      "value": 0.7619
+    },
+    "prediction:g269_1": {
+      "confidence": 0.5493153019177742,
+      "evidence": [],
+      "key": "prediction:g269_1",
+      "kind": "prediction",
+      "value": 0.5493
+    },
+    "prediction:g269_2": {
+      "confidence": 0.16078216374269005,
+      "evidence": [],
+      "key": "prediction:g269_2",
+      "kind": "prediction",
+      "value": 0.1608
+    },
+    "prediction:g269_3": {
+      "confidence": 0.5498703887101725,
+      "evidence": [],
+      "key": "prediction:g269_3",
+      "kind": "prediction",
+      "value": 0.5499
+    },
+    "prediction:g269_4": {
+      "confidence": 0.5504241107256183,
+      "evidence": [],
+      "key": "prediction:g269_4",
+      "kind": "prediction",
+      "value": 0.5504
+    },
+    "prediction:g269_5": {
+      "confidence": 0.30674952343001155,
+      "evidence": [],
+      "key": "prediction:g269_5",
+      "kind": "prediction",
+      "value": 0.3067
     },
     "prediction:g26_0": {
       "confidence": 0.5,
@@ -44118,6 +44214,42 @@
       "kind": "observed",
       "value": "(max (@g71_1 x))"
     },
+    "skill:g269_0": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g269_0"
+      ],
+      "key": "skill:g269_0",
+      "kind": "observed",
+      "value": "(filter_lt:1 (map_add:1 x))"
+    },
+    "skill:g269_1": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g269_1"
+      ],
+      "key": "skill:g269_1",
+      "kind": "observed",
+      "value": "(reverse (@g124_5 x))"
+    },
+    "skill:g269_3": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g269_3"
+      ],
+      "key": "skill:g269_3",
+      "kind": "observed",
+      "value": "(sort (@g71_4 x))"
+    },
+    "skill:g269_4": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g269_4"
+      ],
+      "key": "skill:g269_4",
+      "kind": "observed",
+      "value": "(map_add:2 (@g124_5 x))"
+    },
     "skill:g26_0": {
       "confidence": 1.0,
       "evidence": [
@@ -48212,6 +48344,18 @@
           0.0,
           1.0
         ],
+        "learn:g269_0:small": [
+          1.0,
+          0.0
+        ],
+        "learn:g269_2:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g269_2:small": [
+          0.0,
+          1.0
+        ],
         "learn:g26_1:small": [
           1.0,
           0.0
@@ -52275,6 +52419,26 @@
           0.0
         ],
         "learn:g268_4:small": [
+          0.0,
+          1.0
+        ],
+        "learn:g269_1:small": [
+          1.0,
+          0.0
+        ],
+        "learn:g269_3:small": [
+          1.0,
+          0.0
+        ],
+        "learn:g269_4:small": [
+          1.0,
+          0.0
+        ],
+        "learn:g269_5:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g269_5:small": [
           0.0,
           1.0
         ],
@@ -65535,6 +65699,50 @@
           0.0
         ],
         "learn:g268_5:small": [
+          0.0,
+          1.0
+        ]
+      },
+      "task:g269_0": {
+        "learn:g269_0:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g269_1": {
+        "learn:g269_1:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g269_2": {
+        "learn:g269_2:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g269_2:small": [
+          0.0,
+          1.0
+        ]
+      },
+      "task:g269_3": {
+        "learn:g269_3:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g269_4": {
+        "learn:g269_4:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g269_5": {
+        "learn:g269_5:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g269_5:small": [
           0.0,
           1.0
         ]
@@ -85471,6 +85679,62 @@
         "predicted": 0.29203532457155224,
         "success": true,
         "task": "g268_5"
+      },
+      {
+        "action": "learn:g269_0:small",
+        "error": 0.2381071120653221,
+        "predicted": 0.7618928879346779,
+        "success": true,
+        "task": "g269_0"
+      },
+      {
+        "action": "learn:g269_2:small",
+        "error": 0.7626912447827982,
+        "predicted": 0.7626912447827982,
+        "success": false,
+        "task": "g269_2"
+      },
+      {
+        "action": "learn:g269_1:small",
+        "error": 0.4506846980822258,
+        "predicted": 0.5493153019177742,
+        "success": true,
+        "task": "g269_1"
+      },
+      {
+        "action": "learn:g269_3:small",
+        "error": 0.45012961128982754,
+        "predicted": 0.5498703887101725,
+        "success": true,
+        "task": "g269_3"
+      },
+      {
+        "action": "learn:g269_4:small",
+        "error": 0.44957588927438175,
+        "predicted": 0.5504241107256183,
+        "success": true,
+        "task": "g269_4"
+      },
+      {
+        "action": "learn:g269_5:small",
+        "error": 0.5509764729895749,
+        "predicted": 0.5509764729895749,
+        "success": false,
+        "task": "g269_5"
+      },
+      {
+        "action": "learn:g269_5:large",
+        "error": 0.30674952343001155,
+        "predicted": 0.30674952343001155,
+        "success": false,
+        "task": "g269_5"
+      },
+      {
+        "action": "learn:g269_2:large",
+        "error": 0.16078216374269005,
+        "predicted": 0.16078216374269005,
+        "success": false,
+        "task": "g269_2"
       }
     ]
   }

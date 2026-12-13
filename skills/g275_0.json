@@ -1,0 +1,120 @@
+{
+  "cost": {
+    "max_steps": 24
+  },
+  "counterexamples": [
+    {
+      "expected": [],
+      "input": [
+        5,
+        -2
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [
+        -8
+      ],
+      "input": [
+        1,
+        -8,
+        -8,
+        0
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [],
+  "evidence": {
+    "candidates": 4048,
+    "code_sha": "9555a9394435c30ee06c6be2dc5c4487749b9121",
+    "config_digest": "5612ea7e0158fb75c4c2e376534fc02f21b537793ba20c370c09bfff4abd63dd",
+    "iterations": 3,
+    "learn_status": "converged",
+    "learner_version": "0.24.0",
+    "oracle_queries": 288,
+    "seed": 274
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 274,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "list",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(take:1 (drop:2 x))",
+  "skill_id": "g275_0",
+  "status": "verified",
+  "task_family": "gen_d2",
+  "task_name": "g275_0",
+  "training_examples": [
+    {
+      "input": [
+        6,
+        1,
+        0,
+        5,
+        -1
+      ],
+      "output": [
+        0
+      ]
+    },
+    {
+      "input": [
+        4,
+        -7,
+        4,
+        -7
+      ],
+      "output": [
+        4
+      ]
+    },
+    {
+      "input": [
+        9,
+        -5,
+        0,
+        -9
+      ],
+      "output": [
+        0
+      ]
+    },
+    {
+      "input": [
+        5,
+        -2
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        1,
+        -8,
+        -8,
+        0
+      ],
+      "output": [
+        -8
+      ]
+    }
+  ],
+  "version": 1
+}

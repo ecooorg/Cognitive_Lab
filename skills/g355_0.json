@@ -1,0 +1,142 @@
+{
+  "cost": {
+    "max_steps": 48
+  },
+  "counterexamples": [
+    {
+      "expected": -5,
+      "input": [
+        0,
+        -5
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": -3,
+      "input": [
+        -4,
+        -6,
+        -3
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": -9,
+      "input": [
+        -3,
+        -9,
+        0
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": -9,
+      "input": [
+        3,
+        -3,
+        -9
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [
+    "g122_5"
+  ],
+  "evidence": {
+    "candidates": 58324,
+    "code_sha": "96bda7a13e09cc45bc3522088424b8df5f796efb",
+    "config_digest": "2c2780b34b7c458821a04b430cade59dff187fea73db571ab1cdd801381aa5e4",
+    "iterations": 5,
+    "learn_status": "converged",
+    "learner_version": "0.32.0",
+    "oracle_queries": 336,
+    "seed": 354
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 354,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "int",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(last (@g122_5 x))",
+  "skill_id": "g355_0",
+  "status": "verified",
+  "task_family": "gen_d4",
+  "task_name": "g355_0",
+  "training_examples": [
+    {
+      "input": [],
+      "output": 0
+    },
+    {
+      "input": [
+        -3,
+        0,
+        6,
+        7
+      ],
+      "output": 0
+    },
+    {
+      "input": [
+        2,
+        2,
+        -6,
+        -4,
+        6,
+        6,
+        2,
+        4
+      ],
+      "output": -4
+    },
+    {
+      "input": [
+        0,
+        -5
+      ],
+      "output": -5
+    },
+    {
+      "input": [
+        -4,
+        -6,
+        -3
+      ],
+      "output": -3
+    },
+    {
+      "input": [
+        -3,
+        -9,
+        0
+      ],
+      "output": -9
+    },
+    {
+      "input": [
+        3,
+        -3,
+        -9
+      ],
+      "output": -9
+    }
+  ],
+  "version": 1
+}

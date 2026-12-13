@@ -1,0 +1,121 @@
+{
+  "cost": {
+    "max_steps": 70
+  },
+  "counterexamples": [
+    {
+      "expected": [],
+      "input": [
+        0
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [
+        -2
+      ],
+      "input": [
+        -3
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [
+    "g437_0"
+  ],
+  "evidence": {
+    "candidates": 15978,
+    "code_sha": "5697fe576d55e685b2b4d9b46b178dbed1060794",
+    "config_digest": "9303e089cc4875d70d6ea5a0a907a775943f10cde0b8ff7dd7f5b6f63d1e0c69",
+    "iterations": 3,
+    "learn_status": "converged",
+    "learner_version": "0.33.4",
+    "oracle_queries": 287,
+    "seed": 483
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 483,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "list",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(take:1 (@g437_0 x))",
+  "skill_id": "g484_1",
+  "status": "verified",
+  "task_family": "gen_d3",
+  "task_name": "g484_1",
+  "training_examples": [
+    {
+      "input": [
+        9,
+        -1,
+        3,
+        -1,
+        3,
+        -2
+      ],
+      "output": [
+        10
+      ]
+    },
+    {
+      "input": [
+        5,
+        -8,
+        -8,
+        3,
+        9,
+        8,
+        6,
+        6
+      ],
+      "output": [
+        6
+      ]
+    },
+    {
+      "input": [
+        -2,
+        9,
+        -7,
+        -3,
+        6,
+        -1
+      ],
+      "output": [
+        10
+      ]
+    },
+    {
+      "input": [
+        0
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        -3
+      ],
+      "output": [
+        -2
+      ]
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,117 @@
+{
+  "cost": {
+    "max_steps": 98
+  },
+  "counterexamples": [
+    {
+      "expected": [
+        4
+      ],
+      "input": [
+        2,
+        1,
+        -3,
+        -3,
+        4
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [
+        3
+      ],
+      "input": [
+        -9,
+        2,
+        1,
+        -3,
+        -3
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [
+    "g124_0"
+  ],
+  "evidence": {
+    "candidates": 4971,
+    "code_sha": "9555a9394435c30ee06c6be2dc5c4487749b9121",
+    "config_digest": "1155180af5529c889f3c4ee20ecb2173de00e74fa9b07e996fbc5d4a54027542",
+    "iterations": 3,
+    "learn_status": "converged",
+    "learner_version": "0.24.0",
+    "oracle_queries": 286,
+    "seed": 273
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 273,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "list",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(drop:1 (@g124_0 x))",
+  "skill_id": "g274_5",
+  "status": "verified",
+  "task_family": "gen_d3",
+  "task_name": "g274_5",
+  "training_examples": [
+    {
+      "input": [],
+      "output": []
+    },
+    {
+      "input": [
+        5,
+        5
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        -6
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        2,
+        1,
+        -3,
+        -3,
+        4
+      ],
+      "output": [
+        4
+      ]
+    },
+    {
+      "input": [
+        -9,
+        2,
+        1,
+        -3,
+        -3
+      ],
+      "output": [
+        3
+      ]
+    }
+  ],
+  "version": 1
+}

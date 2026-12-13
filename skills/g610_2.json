@@ -1,0 +1,194 @@
+{
+  "cost": {
+    "max_steps": 63
+  },
+  "counterexamples": [
+    {
+      "expected": [],
+      "input": [
+        8,
+        6,
+        -4
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [],
+      "input": [
+        -4,
+        -4,
+        4,
+        8
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [],
+      "input": [
+        -2,
+        2,
+        -4
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [],
+      "input": [
+        7,
+        -4,
+        -4
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [],
+      "input": [
+        7,
+        -4,
+        -4,
+        4,
+        8
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [],
+      "input": [
+        -5,
+        -4,
+        -4
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [
+    "g444_4"
+  ],
+  "evidence": {
+    "candidates": 58036,
+    "code_sha": "3054c3f06f6e8c12279bfe0967e0002baf537d61",
+    "config_digest": "a8c556359564a545421d5f6ba112281eedc55917a2d869328253fb2a815feb13",
+    "iterations": 7,
+    "learn_status": "converged",
+    "learner_version": "0.33.5",
+    "oracle_queries": 376,
+    "seed": 609
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 609,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "list",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(drop:1 (@g444_4 x))",
+  "skill_id": "g610_2",
+  "status": "verified",
+  "task_family": "gen_d3",
+  "task_name": "g610_2",
+  "training_examples": [
+    {
+      "input": [
+        0,
+        -4,
+        5,
+        1,
+        -7,
+        7,
+        -9,
+        -3
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        -4,
+        4,
+        -3,
+        -6,
+        -6,
+        5,
+        -7,
+        9,
+        -5
+      ],
+      "output": [
+        -6
+      ]
+    },
+    {
+      "input": [
+        9,
+        7
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        8,
+        6,
+        -4
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        -4,
+        -4,
+        4,
+        8
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        -2,
+        2,
+        -4
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        7,
+        -4,
+        -4
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        7,
+        -4,
+        -4,
+        4,
+        8
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        -5,
+        -4,
+        -4
+      ],
+      "output": []
+    }
+  ],
+  "version": 1
+}

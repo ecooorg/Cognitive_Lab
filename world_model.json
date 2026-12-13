@@ -14657,6 +14657,59 @@
         6
       ]
     },
+    "counterexample:g264_2:-8_-8_-8_-8": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g264_2"
+      ],
+      "key": "counterexample:g264_2:-8_-8_-8_-8",
+      "kind": "counterexample",
+      "value": [
+        -8,
+        -8,
+        -8,
+        -8
+      ]
+    },
+    "counterexample:g264_2:1_-5_-7_-4_-5": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g264_2"
+      ],
+      "key": "counterexample:g264_2:1_-5_-7_-4_-5",
+      "kind": "counterexample",
+      "value": [
+        1,
+        -5,
+        -7,
+        -4,
+        -5
+      ]
+    },
+    "counterexample:g264_4:-2_-4": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g264_4"
+      ],
+      "key": "counterexample:g264_4:-2_-4",
+      "kind": "counterexample",
+      "value": [
+        -2,
+        -4
+      ]
+    },
+    "counterexample:g264_5:8_8": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g264_5"
+      ],
+      "key": "counterexample:g264_5:8_8",
+      "kind": "counterexample",
+      "value": [
+        8,
+        8
+      ]
+    },
     "counterexample:g26_0:2": {
       "confidence": 1.0,
       "evidence": [
@@ -24546,6 +24599,24 @@
       "kind": "observed",
       "value": 60000
     },
+    "exhausted:g264_0": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g264_0"
+      ],
+      "key": "exhausted:g264_0",
+      "kind": "observed",
+      "value": 20000
+    },
+    "exhausted:g264_2": {
+      "confidence": 1.0,
+      "evidence": [
+        "cegis:g264_2"
+      ],
+      "key": "exhausted:g264_2",
+      "kind": "observed",
+      "value": 60000
+    },
     "exhausted:g26_3": {
       "confidence": 1.0,
       "evidence": [
@@ -26187,11 +26258,11 @@
     "library:verified_count": {
       "confidence": 1.0,
       "evidence": [
-        "registry:1027"
+        "registry:1032"
       ],
       "key": "library:verified_count",
       "kind": "observed",
-      "value": 1027
+      "value": 1032
     },
     "prediction:abs_sorted": {
       "confidence": 0.5,
@@ -33815,6 +33886,48 @@
       "key": "prediction:g263_5",
       "kind": "prediction",
       "value": 0.3115
+    },
+    "prediction:g264_0": {
+      "confidence": 0.28845627011848507,
+      "evidence": [],
+      "key": "prediction:g264_0",
+      "kind": "prediction",
+      "value": 0.2885
+    },
+    "prediction:g264_1": {
+      "confidence": 0.2589334236573708,
+      "evidence": [],
+      "key": "prediction:g264_1",
+      "kind": "prediction",
+      "value": 0.2589
+    },
+    "prediction:g264_2": {
+      "confidence": 0.31060686255236136,
+      "evidence": [],
+      "key": "prediction:g264_2",
+      "kind": "prediction",
+      "value": 0.3106
+    },
+    "prediction:g264_3": {
+      "confidence": 0.5505633255633255,
+      "evidence": [],
+      "key": "prediction:g264_3",
+      "kind": "prediction",
+      "value": 0.5506
+    },
+    "prediction:g264_4": {
+      "confidence": 0.5511308510646892,
+      "evidence": [],
+      "key": "prediction:g264_4",
+      "kind": "prediction",
+      "value": 0.5511
+    },
+    "prediction:g264_5": {
+      "confidence": 0.7628685189617285,
+      "evidence": [],
+      "key": "prediction:g264_5",
+      "kind": "prediction",
+      "value": 0.7629
     },
     "prediction:g26_0": {
       "confidence": 0.5,
@@ -43322,6 +43435,51 @@
       "kind": "observed",
       "value": "(sum (@g123_0 x))"
     },
+    "skill:g264_0": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g264_0"
+      ],
+      "key": "skill:g264_0",
+      "kind": "observed",
+      "value": "(@g117_0 (@g82_2 x))"
+    },
+    "skill:g264_1": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g264_1"
+      ],
+      "key": "skill:g264_1",
+      "kind": "observed",
+      "value": "(head (map_add:2 x))"
+    },
+    "skill:g264_3": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g264_3"
+      ],
+      "key": "skill:g264_3",
+      "kind": "observed",
+      "value": "(reverse (@g178_0 x))"
+    },
+    "skill:g264_4": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g264_4"
+      ],
+      "key": "skill:g264_4",
+      "kind": "observed",
+      "value": "(last (@g80_3 x))"
+    },
+    "skill:g264_5": {
+      "confidence": 1.0,
+      "evidence": [
+        "acceptance:g264_5"
+      ],
+      "key": "skill:g264_5",
+      "kind": "observed",
+      "value": "(take:3 (filter_even x))"
+    },
     "skill:g26_0": {
       "confidence": 1.0,
       "evidence": [
@@ -47400,6 +47558,10 @@
           0.0,
           1.0
         ],
+        "learn:g264_5:small": [
+          1.0,
+          0.0
+        ],
         "learn:g26_1:small": [
           1.0,
           0.0
@@ -51338,6 +51500,22 @@
           0.0,
           1.0
         ],
+        "learn:g264_2:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g264_2:small": [
+          0.0,
+          1.0
+        ],
+        "learn:g264_3:small": [
+          1.0,
+          0.0
+        ],
+        "learn:g264_4:small": [
+          1.0,
+          0.0
+        ],
         "learn:g26_3:large": [
           0.0,
           1.0
@@ -54851,6 +55029,18 @@
         "learn:g263_2:small": [
           0.0,
           1.0
+        ],
+        "learn:g264_0:large": [
+          1.0,
+          0.0
+        ],
+        "learn:g264_0:small": [
+          0.0,
+          1.0
+        ],
+        "learn:g264_1:small": [
+          1.0,
+          0.0
         ],
         "learn:g26_0:small": [
           1.0,
@@ -64313,6 +64503,50 @@
         "learn:g263_5:small": [
           0.0,
           1.0
+        ]
+      },
+      "task:g264_0": {
+        "learn:g264_0:large": [
+          1.0,
+          0.0
+        ],
+        "learn:g264_0:small": [
+          0.0,
+          1.0
+        ]
+      },
+      "task:g264_1": {
+        "learn:g264_1:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g264_2": {
+        "learn:g264_2:large": [
+          0.0,
+          1.0
+        ],
+        "learn:g264_2:small": [
+          0.0,
+          1.0
+        ]
+      },
+      "task:g264_3": {
+        "learn:g264_3:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g264_4": {
+        "learn:g264_4:small": [
+          1.0,
+          0.0
+        ]
+      },
+      "task:g264_5": {
+        "learn:g264_5:small": [
+          1.0,
+          0.0
         ]
       },
       "task:g26_0": {
@@ -83925,6 +84159,62 @@
         "predicted": 0.1653831343858298,
         "success": false,
         "task": "g263_3"
+      },
+      {
+        "action": "learn:g264_5:small",
+        "error": 0.23713148103827153,
+        "predicted": 0.7628685189617285,
+        "success": true,
+        "task": "g264_5"
+      },
+      {
+        "action": "learn:g264_2:small",
+        "error": 0.5512602084548023,
+        "predicted": 0.5512602084548023,
+        "success": false,
+        "task": "g264_2"
+      },
+      {
+        "action": "learn:g264_3:small",
+        "error": 0.44943667443667445,
+        "predicted": 0.5505633255633255,
+        "success": true,
+        "task": "g264_3"
+      },
+      {
+        "action": "learn:g264_4:small",
+        "error": 0.4488691489353108,
+        "predicted": 0.5511308510646892,
+        "success": true,
+        "task": "g264_4"
+      },
+      {
+        "action": "learn:g264_0:small",
+        "error": 0.25954569613219625,
+        "predicted": 0.25954569613219625,
+        "success": false,
+        "task": "g264_0"
+      },
+      {
+        "action": "learn:g264_1:small",
+        "error": 0.7410665763426292,
+        "predicted": 0.2589334236573708,
+        "success": true,
+        "task": "g264_1"
+      },
+      {
+        "action": "learn:g264_2:large",
+        "error": 0.31060686255236136,
+        "predicted": 0.31060686255236136,
+        "success": false,
+        "task": "g264_2"
+      },
+      {
+        "action": "learn:g264_0:large",
+        "error": 0.7115437298815149,
+        "predicted": 0.28845627011848507,
+        "success": true,
+        "task": "g264_0"
       }
     ]
   }

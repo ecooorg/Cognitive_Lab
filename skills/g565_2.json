@@ -1,0 +1,93 @@
+{
+  "cost": {
+    "max_steps": 52
+  },
+  "counterexamples": [],
+  "depends_on": [
+    "g187_0"
+  ],
+  "evidence": {
+    "candidates": 3009,
+    "code_sha": "3054c3f06f6e8c12279bfe0967e0002baf537d61",
+    "config_digest": "4c5ffc9c390ddde2b81a9d473ead387ad34e176300052c11749e1529870953db",
+    "iterations": 1,
+    "learn_status": "converged",
+    "learner_version": "0.33.5",
+    "oracle_queries": 257,
+    "seed": 564
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 564,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "list",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(reverse (@g187_0 x))",
+  "skill_id": "g565_2",
+  "status": "verified",
+  "task_family": "gen_d3",
+  "task_name": "g565_2",
+  "training_examples": [
+    {
+      "input": [],
+      "output": []
+    },
+    {
+      "input": [
+        -2,
+        -8,
+        3,
+        3,
+        -3,
+        -3,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "input": [
+        -1,
+        -9,
+        7,
+        -6,
+        1,
+        2,
+        6
+      ],
+      "output": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "version": 1
+}

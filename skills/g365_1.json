@@ -1,0 +1,106 @@
+{
+  "cost": {
+    "max_steps": 85
+  },
+  "counterexamples": [
+    {
+      "expected": [
+        2
+      ],
+      "input": [
+        2
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [
+    "g150_4"
+  ],
+  "evidence": {
+    "candidates": 8277,
+    "code_sha": "b4034772bc1c7f13aa240b8a05d0a633ffbf5648",
+    "config_digest": "fd17c4137c94c869e44f0afc3d239af28c8955c9b1cfb696a51585467b5b3a44",
+    "iterations": 2,
+    "learn_status": "converged",
+    "learner_version": "0.32.1",
+    "oracle_queries": 286,
+    "seed": 364
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 364,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "list",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(take:1 (@g150_4 x))",
+  "skill_id": "g365_1",
+  "status": "verified",
+  "task_family": "gen_d2",
+  "task_name": "g365_1",
+  "training_examples": [
+    {
+      "input": [
+        1,
+        7,
+        -4
+      ],
+      "output": [
+        1
+      ]
+    },
+    {
+      "input": [
+        -7,
+        -6,
+        7,
+        -2,
+        -6
+      ],
+      "output": [
+        -7
+      ]
+    },
+    {
+      "input": [
+        4,
+        -8,
+        9,
+        6,
+        -1,
+        -4,
+        -1,
+        -6,
+        4,
+        -4
+      ],
+      "output": [
+        -8
+      ]
+    },
+    {
+      "input": [
+        2
+      ],
+      "output": [
+        2
+      ]
+    }
+  ],
+  "version": 1
+}

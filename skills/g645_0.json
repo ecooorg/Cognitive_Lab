@@ -1,0 +1,131 @@
+{
+  "cost": {
+    "max_steps": 49
+  },
+  "counterexamples": [
+    {
+      "expected": [
+        8,
+        4
+      ],
+      "input": [
+        -8,
+        -4
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [
+        4,
+        8
+      ],
+      "input": [
+        -4,
+        -8
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [
+    "g26_1"
+  ],
+  "evidence": {
+    "candidates": 48579,
+    "code_sha": "3054c3f06f6e8c12279bfe0967e0002baf537d61",
+    "config_digest": "fbead86e41e58d0e4857d75debd209ac6d7008efce36a9d041a7a79f1055a047",
+    "iterations": 3,
+    "learn_status": "converged",
+    "learner_version": "0.33.5",
+    "oracle_queries": 289,
+    "seed": 644
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 644,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "list",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(filter_gt:2 (@g26_1 x))",
+  "skill_id": "g645_0",
+  "status": "verified",
+  "task_family": "gen_d3",
+  "task_name": "g645_0",
+  "training_examples": [
+    {
+      "input": [
+        9,
+        0,
+        -7
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        0,
+        2,
+        9,
+        -2,
+        -8,
+        5,
+        -1,
+        -8
+      ],
+      "output": [
+        8,
+        8
+      ]
+    },
+    {
+      "input": [
+        -2,
+        3,
+        6,
+        7,
+        -6,
+        0,
+        9
+      ],
+      "output": [
+        6,
+        6
+      ]
+    },
+    {
+      "input": [
+        -8,
+        -4
+      ],
+      "output": [
+        8,
+        4
+      ]
+    },
+    {
+      "input": [
+        -4,
+        -8
+      ],
+      "output": [
+        4,
+        8
+      ]
+    }
+  ],
+  "version": 1
+}

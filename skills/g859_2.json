@@ -1,0 +1,193 @@
+{
+  "cost": {
+    "max_steps": 48
+  },
+  "counterexamples": [
+    {
+      "expected": [],
+      "input": [
+        4
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [
+        4
+      ],
+      "input": [
+        -6,
+        -9,
+        4
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [],
+      "input": [
+        -5,
+        0,
+        2
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [
+        7,
+        8
+      ],
+      "input": [
+        4,
+        5,
+        8,
+        7
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [
+        5,
+        7
+      ],
+      "input": [
+        -1,
+        4,
+        5,
+        7
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [],
+      "input": [
+        -9,
+        4,
+        -1
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [
+    "g125_2"
+  ],
+  "evidence": {
+    "candidates": 9881,
+    "code_sha": "203d2fe2d77689dbdca8bdf2bc12dbfdd8dd111f",
+    "config_digest": "a5681e36712cd61ced909dd6d39d40915618a456fa8f21b75a095e84e93842b8",
+    "iterations": 7,
+    "learn_status": "converged",
+    "learner_version": "0.33.10",
+    "oracle_queries": 396,
+    "seed": 858
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 858,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "list",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(filter_gt:2 (@g125_2 x))",
+  "skill_id": "g859_2",
+  "status": "verified",
+  "task_family": "gen_d3",
+  "task_name": "g859_2",
+  "training_examples": [
+    {
+      "input": [
+        -9,
+        -8,
+        0,
+        4,
+        4,
+        -9
+      ],
+      "output": [
+        4,
+        4
+      ]
+    },
+    {
+      "input": [],
+      "output": []
+    },
+    {
+      "input": [
+        -3,
+        7
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        4
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        -6,
+        -9,
+        4
+      ],
+      "output": [
+        4
+      ]
+    },
+    {
+      "input": [
+        -5,
+        0,
+        2
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        4,
+        5,
+        8,
+        7
+      ],
+      "output": [
+        7,
+        8
+      ]
+    },
+    {
+      "input": [
+        -1,
+        4,
+        5,
+        7
+      ],
+      "output": [
+        5,
+        7
+      ]
+    },
+    {
+      "input": [
+        -9,
+        4,
+        -1
+      ],
+      "output": []
+    }
+  ],
+  "version": 1
+}

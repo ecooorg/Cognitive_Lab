@@ -1,0 +1,117 @@
+{
+  "cost": {
+    "max_steps": 48
+  },
+  "counterexamples": [
+    {
+      "expected": [
+        0,
+        1
+      ],
+      "input": [
+        -7,
+        -1,
+        4,
+        5
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [
+    "g125_2"
+  ],
+  "evidence": {
+    "candidates": 37360,
+    "code_sha": "3054c3f06f6e8c12279bfe0967e0002baf537d61",
+    "config_digest": "3c2edc0de718d5eb3b634c28f8d7d38fdfb7dc9a23b4eb61c8fbdca311d1cb47",
+    "iterations": 2,
+    "learn_status": "converged",
+    "learner_version": "0.33.5",
+    "oracle_queries": 288,
+    "seed": 667
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 667,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "list",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(map_mod:2 (@g125_2 x))",
+  "skill_id": "g668_1",
+  "status": "verified",
+  "task_family": "gen_d3",
+  "task_name": "g668_1",
+  "training_examples": [
+    {
+      "input": [
+        6,
+        4,
+        -5,
+        -3,
+        9,
+        0,
+        -9,
+        -3,
+        -1,
+        7,
+        -1,
+        5
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "input": [
+        5,
+        9
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        7,
+        0
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        -7,
+        -1,
+        4,
+        5
+      ],
+      "output": [
+        0,
+        1
+      ]
+    }
+  ],
+  "version": 1
+}

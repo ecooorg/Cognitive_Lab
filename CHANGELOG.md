@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.33.11 - Final note before archiving
+
+- README states the final state: frozen at 2026-12-15 15:42 UTC, successor ecooorg/Aether_Lab (code and experiment loop), data kept on `ace-ledger` and `workflow-logs`. Documentation only.
+
 ## 0.33.10 - Freeze at the end of cycle C5.0 (0.33.9 is the library-cap change in Aether_Lab)
 
 - Owner decision 2026-12-14: ACE moved to ecooorg/Aether_Lab (`cognitive/`, with its full history). Experiments here keep running back to back until `stop_at` (`2026-12-15T15:42:00Z`, new key in `.github/ace-conductor.json`); after that the conductor starts nothing, not even when forced, and the watchdog stops. Data on `ace-ledger` and `workflow-logs` is kept and never deleted.

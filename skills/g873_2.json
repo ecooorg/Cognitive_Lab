@@ -1,0 +1,106 @@
+{
+  "cost": {
+    "max_steps": 37
+  },
+  "counterexamples": [],
+  "depends_on": [],
+  "evidence": {
+    "candidates": 38724,
+    "code_sha": "203d2fe2d77689dbdca8bdf2bc12dbfdd8dd111f",
+    "config_digest": "1c35012308ab6830600264b178c80b9c952cb5bf6b46a55b9e1cad17d15d7e56",
+    "iterations": 1,
+    "learn_status": "converged",
+    "learner_version": "0.33.10",
+    "oracle_queries": 257,
+    "seed": 872
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 872,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "list",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(reverse (map_mod:2 (filter_lt:1 x)))",
+  "skill_id": "g873_2",
+  "status": "verified",
+  "task_family": "gen_d3",
+  "task_name": "g873_2",
+  "training_examples": [
+    {
+      "input": [
+        -8,
+        4,
+        -1,
+        -5,
+        9,
+        3,
+        -3,
+        1,
+        2
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "input": [
+        3,
+        7,
+        9,
+        -9,
+        8,
+        2,
+        0,
+        7,
+        -5,
+        2,
+        0
+      ],
+      "output": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "input": [
+        -8,
+        -2,
+        -6,
+        1,
+        5,
+        2,
+        4,
+        4,
+        7,
+        2
+      ],
+      "output": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "version": 1
+}

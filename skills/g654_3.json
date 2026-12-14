@@ -1,0 +1,98 @@
+{
+  "cost": {
+    "max_steps": 34
+  },
+  "counterexamples": [
+    {
+      "expected": 1,
+      "input": [
+        0
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [
+    "g161_3"
+  ],
+  "evidence": {
+    "candidates": 40968,
+    "code_sha": "3054c3f06f6e8c12279bfe0967e0002baf537d61",
+    "config_digest": "8b5e43033059325c9737167b888b62584a6cf1e62c9ae0de058520a9a3326f45",
+    "iterations": 2,
+    "learn_status": "converged",
+    "learner_version": "0.33.5",
+    "oracle_queries": 290,
+    "seed": 653
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 653,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "int",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(len (@g161_3 x))",
+  "skill_id": "g654_3",
+  "status": "verified",
+  "task_family": "gen_d4",
+  "task_name": "g654_3",
+  "training_examples": [
+    {
+      "input": [
+        -6,
+        8,
+        6,
+        -5,
+        2,
+        4,
+        -8,
+        9,
+        -7
+      ],
+      "output": 2
+    },
+    {
+      "input": [
+        -5,
+        -1,
+        -7,
+        -6,
+        -9,
+        3
+      ],
+      "output": 0
+    },
+    {
+      "input": [
+        6,
+        -2,
+        -8,
+        0,
+        2
+      ],
+      "output": 1
+    },
+    {
+      "input": [
+        0
+      ],
+      "output": 1
+    }
+  ],
+  "version": 1
+}

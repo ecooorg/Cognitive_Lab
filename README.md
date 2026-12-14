@@ -1,5 +1,7 @@
 # Cognitive_Lab: Aether Cognitive Engine (ACE)
 
+> **Frozen from 2026-12-15 15:42 UTC (owner decision 2026-12-14).** ACE continues in [ecooorg/Aether_Lab](https://github.com/ecooorg/Aether_Lab) (`cognitive/`). This repository's data is kept.
+
 ACE is a compact, CPU-only research system that **learns reusable skills from experience, verifies them, stores them and
 reuses them**, without an external LLM anywhere in its learning or evaluation loop. It is a separate research line next to
 [`Aether_Reverse`](https://github.com/ecooorg/Aether_Reverse) (production Aether) and
@@ -8,7 +10,7 @@ reuses them**, without an external LLM anywhere in its learning or evaluation lo
 
 > The proposal names the repository `Aether_Cognitive_Lab`; the repository that exists is `Cognitive_Lab`. Nothing depends on the name.
 
-## What is here (version 0.33.8, milestone ACE-4 (measured, small))
+## What is here (version 0.33.10, milestone ACE-4 (measured, small))
 
 | Part | What it does |
 |---|---|

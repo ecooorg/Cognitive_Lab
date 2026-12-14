@@ -18,7 +18,8 @@ SCHEMA = "ace-status@1"
 CONFIG_PATH = ".github/ace-conductor.json"
 BOUNDS = {"max_runs_per_24h": (1, 1000), "max_failure_streak": (1, 10), "max_ledger_entries": (1, 5000)}
 DEFAULTS: dict[str, Any] = {"enabled": True, "experiment_config": "experiments/configs/curriculum_v1.json", "max_runs_per_24h": 700,
-                            "max_failure_streak": 3, "max_ledger_entries": 3000}
+                            "max_failure_streak": 3, "max_ledger_entries": 3000,
+                            "stop_at": ""}  # UTC ISO time after which nothing starts: frozen (owner decision 2026-12-14)
 # Automatic recovery (0.27): after a failure streak the watchdog may start ONE probe experiment per cooldown; a persistent
 # cause stops at the cap and waits for force=true. A failed finalization counts as a failure (it records nothing).
 RECOVER_COOLDOWN_MINUTES = 20
@@ -46,6 +47,13 @@ def parse_config(text: str) -> dict[str, Any]:
         value = data[key]
         if isinstance(value, bool) or not isinstance(value, int) or not low <= value <= high:
             raise ConfigError(f"{key} must be an integer from {low} to {high}")
+    if not isinstance(data["stop_at"], str):
+        raise ConfigError("stop_at must be a UTC ISO time or empty")
+    if data["stop_at"]:
+        try:
+            _time(data["stop_at"])
+        except ValueError as exc:
+            raise ConfigError("stop_at must be a UTC ISO time or empty") from exc
     return data
 
 
@@ -83,7 +91,7 @@ def run_facts(runs: list[dict[str, Any]], now: datetime, finalize_runs: list[dic
 
 def rearm(config: dict[str, Any], facts: dict[str, Any], disabled_variable: bool) -> bool:
     """Whether the watchdog should keep watching: not when switched off, manually stopped, out of ledger budget or given up."""
-    return not (disabled_variable or not config["enabled"] or facts["last_completed"] == "cancelled"
+    return not (disabled_variable or not config["enabled"] or facts.get("frozen") or facts["last_completed"] == "cancelled"
                 or facts["ledger_seq"] >= config["max_ledger_entries"] or facts["failure_streak"] >= RECOVER_STREAK_CAP)
 
 
@@ -97,7 +105,8 @@ def decide(config: dict[str, Any], runs: list[dict[str, Any]], ledger: dict[str,
     learned = sorted(set(tasks) & {str(item) for item in have})  # skills of other task sets do not count as progress here
     task_count = len(tasks)
     skills = len(learned)
-    facts.update({"ledger_seq": seq, "skills": skills, "tasks": task_count})
+    facts.update({"ledger_seq": seq, "skills": skills, "tasks": task_count,
+                  "frozen": bool(config.get("stop_at")) and now >= _time(config["stop_at"])})
     start = {"config": config["experiment_config"], "seed": seq}  # the seed follows the ledger, so consecutive runs differ
 
     def result(action: str, reason: str) -> dict[str, Any]:
@@ -110,6 +119,8 @@ def decide(config: dict[str, Any], runs: list[dict[str, Any]], ledger: dict[str,
         return result("skip", "switched off by the repository variable ACE_CONDUCTOR_DISABLED")
     if not config["enabled"]:
         return result("skip", "switched off in .github/ace-conductor.json")
+    if facts["frozen"]:
+        return result("skip", f"frozen: the experiment period ended at {config['stop_at']} (ACE continues in ecooorg/Aether_Lab)")
     if facts["active"]:
         return result("skip", "an experiment run is already queued or running")
     if task_count and skills >= task_count:

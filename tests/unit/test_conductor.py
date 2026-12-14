@@ -65,12 +65,14 @@ def test_manual_stop_and_failure_streak_pause_until_forced_and_success_resets():
 
 
 def test_configuration_is_validated_and_the_committed_one_is_valid():
-    assert conductor.parse_config(Path(conductor.CONFIG_PATH).read_text()) == conductor.DEFAULTS
+    committed = conductor.parse_config(Path(conductor.CONFIG_PATH).read_text())
+    assert committed == dict(conductor.DEFAULTS, stop_at="2026-12-15T15:42:00Z")  # freeze, owner decision 2026-12-14
     good = dict(conductor.DEFAULTS)
     for bad in ("nope", "[]", json.dumps({**good, "extra": 1}), json.dumps({**good, "enabled": 1}),
                 json.dumps({**good, "experiment_config": "../x.json"}), json.dumps({**good, "experiment_config": "experiments/configs/../../x.json"}),
                 json.dumps({**good, "experiment_config": "experiments/configs/x.txt"}), json.dumps({**good, "max_runs_per_24h": 0}), json.dumps({**good, "max_runs_per_24h": 1001}),
-                json.dumps({**good, "max_ledger_entries": 5001}), json.dumps({**good, "max_failure_streak": True})):
+                json.dumps({**good, "max_ledger_entries": 5001}), json.dumps({**good, "max_failure_streak": True}),
+                json.dumps({**good, "stop_at": 5}), json.dumps({**good, "stop_at": "soon"})):
         with pytest.raises(conductor.ConfigError):
             conductor.parse_config(bad)
 
@@ -140,3 +142,10 @@ def test_the_watchdog_keeps_watching_only_while_ace_should_run():
     assert decide([run(30)], disabled=True)["rearm_watchdog"] is False
     assert decide([run(30, conclusion="cancelled")])["rearm_watchdog"] is False
     assert decide(ledger={"seq": conductor.DEFAULTS["max_ledger_entries"], "skill_ids": []})["rearm_watchdog"] is False
+
+
+def test_after_stop_at_nothing_starts_not_even_forced_and_the_watchdog_stops():
+    for force in (False, True):
+        result = decide([run(400)], stop_at="2026-12-12T11:00:00Z", force=force)
+        assert result["action"] == "skip" and "frozen" in result["reason"] and result["rearm_watchdog"] is False
+    assert decide([run(400)], stop_at="2026-12-13T00:00:00Z")["action"] == "start"

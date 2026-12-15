@@ -1,0 +1,118 @@
+{
+  "cost": {
+    "max_steps": 87
+  },
+  "counterexamples": [
+    {
+      "expected": 0,
+      "input": [
+        6
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": -4,
+      "input": [
+        -5
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": 0,
+      "input": [
+        -2
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [
+    "g110_0",
+    "g132_1"
+  ],
+  "evidence": {
+    "candidates": 56398,
+    "code_sha": "64f46bbe807e614bd69de9fe13643a83babc7ca9",
+    "config_digest": "39d5236e1ac587e367cd84be72ba4ef75c2f92c4bab9bbf68f90e6682e53fe9c",
+    "iterations": 4,
+    "learn_status": "converged",
+    "learner_version": "0.33.11",
+    "oracle_queries": 302,
+    "seed": 1037
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 1037,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "int",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(@g132_1 (@g110_0 x))",
+  "skill_id": "g1038_0",
+  "status": "verified",
+  "task_family": "gen_d4",
+  "task_name": "g1038_0",
+  "training_examples": [
+    {
+      "input": [
+        -5,
+        -1,
+        -8
+      ],
+      "output": 0
+    },
+    {
+      "input": [],
+      "output": 0
+    },
+    {
+      "input": [
+        9,
+        6,
+        2,
+        3,
+        8,
+        -8,
+        -3,
+        1,
+        8,
+        9,
+        -1
+      ],
+      "output": 2
+    },
+    {
+      "input": [
+        6
+      ],
+      "output": 0
+    },
+    {
+      "input": [
+        -5
+      ],
+      "output": -4
+    },
+    {
+      "input": [
+        -2
+      ],
+      "output": 0
+    }
+  ],
+  "version": 1
+}

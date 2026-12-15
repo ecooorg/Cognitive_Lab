@@ -1,0 +1,123 @@
+{
+  "cost": {
+    "max_steps": 19
+  },
+  "counterexamples": [
+    {
+      "expected": [],
+      "input": [
+        -5,
+        -9,
+        6
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [
+        6
+      ],
+      "input": [
+        6,
+        0
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [],
+  "evidence": {
+    "candidates": 56588,
+    "code_sha": "64f46bbe807e614bd69de9fe13643a83babc7ca9",
+    "config_digest": "7f6d104dfd291066aeb9db3d95eb3a7644feeafb393a4ca72e0c8479ef704a44",
+    "iterations": 3,
+    "learn_status": "converged",
+    "learner_version": "0.33.11",
+    "oracle_queries": 300,
+    "seed": 1010
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 1010,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "list",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(take:1 (filter_even (take:2 x)))",
+  "skill_id": "g1011_1",
+  "status": "verified",
+  "task_family": "gen_d3",
+  "task_name": "g1011_1",
+  "training_examples": [
+    {
+      "input": [
+        -1,
+        -6,
+        -1,
+        5,
+        4,
+        9,
+        3,
+        -3,
+        -6,
+        0,
+        7,
+        -3
+      ],
+      "output": [
+        -6
+      ]
+    },
+    {
+      "input": [
+        5,
+        2,
+        -8,
+        4
+      ],
+      "output": [
+        2
+      ]
+    },
+    {
+      "input": [
+        6,
+        7
+      ],
+      "output": [
+        6
+      ]
+    },
+    {
+      "input": [
+        -5,
+        -9,
+        6
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        6,
+        0
+      ],
+      "output": [
+        6
+      ]
+    }
+  ],
+  "version": 1
+}

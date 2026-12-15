@@ -1,0 +1,187 @@
+{
+  "cost": {
+    "max_steps": 75
+  },
+  "counterexamples": [
+    {
+      "expected": [
+        9
+      ],
+      "input": [
+        1,
+        4,
+        9
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [],
+      "input": [
+        -9,
+        -6,
+        5
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [],
+      "input": [
+        7,
+        5
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [],
+      "input": [
+        -9,
+        7,
+        5
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [
+        8
+      ],
+      "input": [
+        1,
+        4,
+        8,
+        4
+      ],
+      "reason": "output differs from the checker"
+    },
+    {
+      "expected": [],
+      "input": [
+        -9,
+        4,
+        8,
+        4
+      ],
+      "reason": "output differs from the checker"
+    }
+  ],
+  "depends_on": [
+    "g106_1",
+    "g124_5"
+  ],
+  "evidence": {
+    "candidates": 24445,
+    "code_sha": "64f46bbe807e614bd69de9fe13643a83babc7ca9",
+    "config_digest": "d4a86740e8bae8478e1d11ecf03c495eb8cc3a0ed4825b13902765bb3310513f",
+    "iterations": 7,
+    "learn_status": "converged",
+    "learner_version": "0.33.11",
+    "oracle_queries": 338,
+    "seed": 982
+  },
+  "holdout": {
+    "accuracy": 1.0,
+    "seed": 982,
+    "size": 100
+  },
+  "input_types": [
+    "list"
+  ],
+  "limitations": [
+    "Verified only on lists of at most 12 integers in [-9, 9].",
+    "Verified by holdout and counterexample search, not by proof."
+  ],
+  "output_type": "list",
+  "postconditions": [],
+  "preconditions": {
+    "input_type": "list",
+    "max_length": 12,
+    "value_range": [
+      -9,
+      9
+    ]
+  },
+  "program": "(@g124_5 (@g106_1 x))",
+  "skill_id": "g983_4",
+  "status": "verified",
+  "task_family": "gen_d3",
+  "task_name": "g983_4",
+  "training_examples": [
+    {
+      "input": [
+        -5,
+        3,
+        0,
+        -6
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        -6,
+        1
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        -1,
+        2,
+        -2
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        1,
+        4,
+        9
+      ],
+      "output": [
+        9
+      ]
+    },
+    {
+      "input": [
+        -9,
+        -6,
+        5
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        7,
+        5
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        -9,
+        7,
+        5
+      ],
+      "output": []
+    },
+    {
+      "input": [
+        1,
+        4,
+        8,
+        4
+      ],
+      "output": [
+        8
+      ]
+    },
+    {
+      "input": [
+        -9,
+        4,
+        8,
+        4
+      ],
+      "output": []
+    }
+  ],
+  "version": 1
+}
